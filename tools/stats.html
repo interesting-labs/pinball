@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="sv">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIP IT! Pinball: statistik</title>
+<style>
+  :root { --bg: #0f1115; --card: #181b22; --line: #2a2f3a; --ink: #e8eaf0; --dim: #8b93a5; --hot: #ff9d2e; --cool: #5fb4ff; --ok: #6fd08c; --bad: #ff6b6b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 60px; }
+  header { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: 0.02em; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.09em; color: var(--dim); margin: 0 0 12px; font-weight: 600; }
+  a { color: var(--cool); text-decoration: none; }
+  #when { color: var(--dim); font-size: 13px; margin-left: auto; }
+  button { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--dim); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .tile, .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .tile b { display: block; white-space: nowrap; font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .tile span { color: var(--dim); font-size: 13px; }
+  .tile.now b { color: var(--hot); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; margin-bottom: 14px; }
+  .wide { margin-bottom: 14px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: var(--dim); font-weight: 500; font-size: 12px; padding: 4px 10px 6px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  td { padding: 6px 10px 6px 0; border-bottom: 1px solid #20242d; white-space: nowrap; }
+  td.n, th.n { text-align: right; }
+  tr:last-child td { border-bottom: 0; }
+  .bars { display: flex; align-items: flex-end; gap: 3px; height: 150px; }
+  .bars { justify-content: center; }
+  .bars > div { flex: 1; min-width: 4px; max-width: 46px; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; position: relative; }
+  .bars i { display: block; border-radius: 3px 3px 0 0; }
+  .bars i.a { background: var(--cool); opacity: 0.45; }
+  .bars i.b { background: var(--hot); position: absolute; left: 22%; right: 22%; bottom: 0; }
+  .axis { display: flex; justify-content: space-between; color: var(--dim); font-size: 12px; margin-top: 6px; }
+  .key { color: var(--dim); font-size: 12px; margin-top: 8px; }
+  .key i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 5px 0 12px; vertical-align: -1px; }
+  .row { display: grid; grid-template-columns: 150px 1fr 56px; gap: 10px; align-items: center; padding: 4px 0; }
+  .row div { background: #232833; border-radius: 4px; height: 10px; overflow: hidden; }
+  .row div i { display: block; height: 100%; background: var(--cool); }
+  .row em { font-style: normal; text-align: right; font-variant-numeric: tabular-nums; }
+  .tag { font-size: 11px; padding: 1px 7px; border-radius: 9px; border: 1px solid var(--line); color: var(--dim); }
+  .tag.m { color: var(--hot); border-color: #6b4a1c; }
+  .dim { color: var(--dim); }
+  #err { background: #3a1d1d; border: 1px solid #6b2a2a; border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; display: none; }
+  .empty { color: var(--dim); padding: 8px 0; }
+</style>
+<main>
+  <header>
+    <h1>SHIP IT! Pinball</h1>
+    <a id="site" href="__SITE__" target="_blank" rel="noopener">__SITE__</a>
+    <span id="when"></span>
+    <button id="again">Uppdatera</button>
+  </header>
+  <div id="err"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="grid">
+    <section class="card"><h2>Per dag</h2><div id="days"></div></section>
+    <section class="card"><h2>Per timme, senaste två dygnen</h2><div id="hours"></div></section>
+  </div>
+  <div class="grid">
+    <section class="card"><h2>Hur de spelar (snitt per spel)</h2><div id="how"></div></section>
+    <section class="card"><h2>Avbrutna spel</h2><div id="left"></div></section>
+    <section class="card"><h2>Länder</h2><div id="countries"></div></section>
+    <section class="card"><h2>Topplistan</h2><div id="top"></div></section>
+  </div>
+  <section class="card wide"><h2>Senaste spelen</h2><div id="recent"></div></section>
+  <section class="card wide"><h2>Dag för dag</h2><div id="daytable"></div><div class="key" id="peaknote"></div></section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const num = (n) => (n == null ? '–' : Number(n).toLocaleString('sv-SE'));
+const time = (s) => (s == null ? '–' : s >= 60 ? `${Math.floor(s / 60)} min ${Math.round(s % 60)} s` : `${Math.round(s)} s`);
+const clock = (iso) => new Date(iso).toLocaleString('sv-SE', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+const pct = (a, b) => (b ? Math.round((100 * a) / b) + ' %' : '–');
+const land = (c) => { try { return c ? new Intl.DisplayNames(['sv'], { type: 'region' }).of(c) : 'Okänt'; } catch { return c || 'Okänt'; } };
+const why = { autopilot: 'autopilot', 'automated browser': 'styrd webbläsare', 'no flipper was pressed': 'ingen flipper tryckt' };
+
+function bars(items, a, b, label) {
+  if (!items.length) return '<div class="empty">Inget ännu.</div>';
+  const max = Math.max(1, ...items.map((d) => Math.max(d[a] || 0, d[b] || 0)));
+  return `<div class="bars">${items.map((d) => `<div title="${esc(label(d))}: ${d[a] || 0} besök, ${d[b] || 0} startade spel"><i class="a" style="height:${(100 * (d[a] || 0)) / max}%"></i><i class="b" style="height:${(100 * (d[b] || 0)) / max}%"></i></div>`).join('')}</div>
+    <div class="axis"><span>${esc(label(items[0]))}</span><span>högst ${num(max)}</span><span>${esc(label(items[items.length - 1]))}</span></div>
+    <div class="key"><i style="background:var(--cool);opacity:.45;margin-left:0"></i>besök<i style="background:var(--hot)"></i>startade spel</div>`;
+}
+const rows = (list) => (list.length ? list.map(([k, v, share, text]) => `<div class="row"><span>${esc(k)}</span><div><i style="width:${Math.max(0, Math.min(100, share))}%"></i></div><em>${esc(text ?? num(v))}</em></div>`).join('') : '<div class="empty">Inget ännu.</div>');
+const table = (head, body) => (body.length ? `<table><tr>${head.map((h) => `<th class="${h[1] || ''}">${h[0]}</th>`).join('')}</tr>${body.join('')}</table>` : '<div class="empty">Inget ännu.</div>');
+
+function draw(d) {
+  const t = d.totals || {}, today = new Date().toISOString().slice(0, 10), now = (d.days || []).find((x) => x.day === today) || {};
+  const machines = (d.kinds || []).filter((k) => k.kind === 'machine').reduce((s, k) => s + k.n, 0);
+  $('tiles').innerHTML = [
+    ['now', d.players24, 'spelare senaste dygnet'], ['', now.peak || 0, 'flest samtidigt i dag' + (now.peak_at ? ', kl. ' + new Date(now.peak_at).toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit' }) : '')], ['', d.peak?.all?.n || 0, 'flest samtidigt någonsin' + (d.peak?.all?.at ? ', ' + clock(d.peak.all.at) : '')], ['', now.visitors || 0, 'besökare i dag'], ['', now.games_started || 0, 'startade spel i dag'],
+    ['', t.visitors, 'besökare totalt'], ['', t.players, 'spelare totalt'], ['', t.started, 'startade spel totalt'],
+    ['', pct(t.games + machines, t.started), 'spelade klart'], ['', time(t.avg_seconds), 'snittid per spel'], ['', num(t.best), 'bästa poäng'], ['', machines, 'maskinresultat'],
+  ].map(([c, v, l]) => `<div class="tile ${c}"><b>${typeof v === 'number' ? num(v) : esc(v ?? '–')}</b><span>${l}</span></div>`).join('');
+
+  const days = [...(d.days || [])].reverse().slice(-30);
+  $('days').innerHTML = bars(days, 'visits', 'games_started', (x) => x.day);
+  $('hours').innerHTML = bars(d.hours || [], 'visits', 'starts', (x) => clock(x.hour + ':00:00Z'));
+
+  const h = d.how_they_play || {};
+  $('how').innerHTML = t.games ? rows([
+    ['Släppta appar', h.apps, 100], ['Användare i appen', h.users, 100], ['Startade lägen', h.modes, 100], ['Flippertryck', h.flips, 100],
+    ['Nådde finalen', 0, h.reached_finale_pct || 0, (h.reached_finale_pct ?? 0) + ' %'], ['Spelade på pekskärm', 0, h.touch_pct || 0, (h.touch_pct ?? 0) + ' %'],
+    ['Hade spelat förut', 0, h.returning_pct || 0, (h.returning_pct ?? 0) + ' %'], ['Skrev in namn', 0, t.games ? (100 * t.named) / t.games : 0, pct(t.named, t.games)],
+  ].map((r) => (r[3] ? r : [r[0], r[1], 0, num(r[1])]))) : '<div class="empty">Inga färdigspelade spel ännu.</div>';
+  $('peaknote').textContent = d.peak?.guessed ? `Flest samtidigt: ${num(d.peak.guessed)} startade spel saknar rapport om hur länge de varade och räknas som ${d.peak.guess_seconds} sekunder vardera.` : '';
+  const L = d.left || {};
+  $('left').innerHTML = L.n ? rows([['Under 30 s', L.under_30s], ['30 s till 2 min', L.under_2min], ['2 till 5 min', L.under_5min], ['Över 5 min', L.longer], ['Slutade på boll 1', L.ball1], ['Slutade på boll 2', L.ball2], ['Slutade på boll 3', L.ball3], ['Tryckte aldrig flipper', L.never_flipped]].map(([k, v]) => [k, v || 0, (100 * (v || 0)) / L.n])) + `<div class="key">${num(L.n)} avbrutna spel, i snitt efter ${time(L.avg_seconds)}. Räknas från när fliken stängs eller göms.</div>` : '<div class="empty">Inga avbrutna spel rapporterade ännu.</div>';
+  const cmax = Math.max(1, ...(d.countries || []).map((c) => c.visitors));
+  $('countries').innerHTML = rows((d.countries || []).map((c) => [land(c.country), c.visitors, (100 * c.visitors) / cmax]));
+  $('top').innerHTML = table([['#'], ['Namn'], ['Poäng', 'n'], ['Dag']], (d.top || []).map((r, i) => `<tr><td class="dim">${i + 1}</td><td>${esc(r.name)}</td><td class="n">${num(r.score)}</td><td class="dim">${esc(r.day)}</td></tr>`))
+    + (d.machines ? '<h2 style="margin-top:16px">Maskinlistan (synlig)</h2>' + table([['#'], ['Namn'], ['Poäng', 'n']], d.machines.map((r, i) => `<tr><td class="dim">${i + 1}</td><td>${esc(r.name)}</td><td class="n">${num(r.score)}</td></tr>`)) : `<div class="key" style="margin-top:12px">Maskinlistan är dold för spelare tills det finns minst tre maskinresultat (nu ${machines}).</div>`);
+
+  $('recent').innerHTML = table([['När'], ['Vem'], ['Poäng', 'n'], ['Tid', 'n'], ['Appar', 'n'], ['Användare', 'n'], ['Lägen', 'n'], ['Flippar', 'n'], ['Land'], ['Skärm'], ['']], (d.recent || []).map((g) => { const s = g.stats || {}; return `<tr><td class="dim">${clock(g.created)}</td><td>${g.name ? esc(g.name) : '<span class="dim">utan namn</span>'}</td><td class="n">${num(g.score)}</td><td class="n">${time(g.seconds)}</td><td class="n">${num(s.apps)}</td><td class="n">${num(s.users)}</td><td class="n">${num(s.modes)}</td><td class="n">${num(s.flips)}</td><td>${esc(land(g.country))}</td><td class="dim">${s.touch ? 'pek' : 'dator'} ${s.w || '?'}×${s.h || '?'}</td><td>${g.kind === 'quit' ? `<span class="tag">avbrutet på boll ${s.ball || '?'}</span>` : g.kind === 'machine' ? `<span class="tag m">maskin: ${esc(why[g.why] || g.why || '')}</span>` : s.returning ? '<span class="tag">återkommer</span>' : ''}</td></tr>`; }));
+  $('daytable').innerHTML = table([['Dag'], ['Besökare', 'n'], ['Besök', 'n'], ['Startade spel', 'n'], ['Av återkommande', 'n'], ['Flest samtidigt', 'n'], ['Spelade klart', 'n'], ['Avbrutna', 'n'], ['Snittid', 'n'], ['Bästa poäng', 'n']], (d.days || []).map((x) => `<tr><td>${esc(x.day)}</td><td class="n">${num(x.visitors)}</td><td class="n">${num(x.visits)}</td><td class="n">${num(x.games_started)}</td><td class="n">${num(x.started_by_returning)}</td><td class="n">${num(x.peak)}</td><td class="n">${num(x.games_finished)}</td><td class="n">${num(x.games_left)}</td><td class="n">${time(x.avg_seconds)}</td><td class="n">${num(x.best)}</td></tr>`));
+}
+
+async function load() {
+  try {
+    const r = await fetch('/data', { cache: 'no-store' });
+    const d = await r.json();
+    if (!r.ok) throw new Error(r.status === 403 ? 'Sajten godtog inte nyckeln i .secrets/online.env.' : d.error || 'Fel ' + r.status);
+    $('err').style.display = 'none';
+    draw(d);
+    $('when').textContent = 'Hämtat ' + new Date().toLocaleTimeString('sv-SE');
+  } catch (e) {
+    $('err').style.display = 'block';
+    $('err').textContent = 'Kunde inte hämta statistiken: ' + e.message;
+  }
+}
+$('again').onclick = load;
+// no automatic refresh: every fetch reads thousands of database rows (free tier daily limit). Button or reload only.
+load();
+</script>
+</html>

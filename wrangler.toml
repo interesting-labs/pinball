@@ -1,0 +1,9 @@
+# Cloudflare Pages project for SHIP IT! Pinball. `npm run build` writes dist/, functions/ is the small API.
+name = "shipit-pinball"
+compatibility_date = "2026-06-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "<your-d1-database-name>"
+database_id = "<your-d1-database-id>"

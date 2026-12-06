@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Starter Table</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b0e1a; overflow: hidden; touch-action: none; }
+      canvas { display: block; }
+      #dmd { position: fixed; top: 12px; left: 12px; width: clamp(240px, 26vw, 420px); padding: 7px; box-sizing: border-box;
+        border: 2px solid #2b2d3a; border-radius: 10px; background: #050507; pointer-events: none; }
+      #dmd canvas { width: 100%; height: auto; border-radius: 4px; }
+      #help { position: fixed; left: 12px; bottom: 12px; color: #7c86a0; pointer-events: none;
+        font: 12px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      @media (max-aspect-ratio: 3/4) {
+        #dmd { left: 50%; transform: translateX(-50%); width: min(92vw, 420px); }
+        #help { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="dmd"><canvas id="dmd-canvas"></canvas></div>
+    <div id="help">
+      FLIPPERS: SHIFT / ARROWS / Z M<br />
+      START, LAUNCH: SPACE (HOLD, LET GO)<br />
+      NUDGE: UP ARROW &nbsp; SOUND: S
+    </div>
+    <script type="module" src="/src/starter/main.js"></script>
+  </body>
+</html>

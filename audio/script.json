@@ -1,0 +1,3005 @@
+{
+ "_about": "Source of truth for every generated sound in SHIP IT! Pinball. Voice files are public/audio/vo/<cue>_<index>.mp3 (index = position in the cue's list), effects are public/audio/sfx/<name>_<index>.mp3, music is public/audio/music/<state>.mp3. Run `node tools/build_audio_manifest.mjs` after adding files. Lines marked \"unused\": true are retired (old ordinary-programmer theme): the game never plays them and their recorded files were removed (still in git history); the entries stay so indexes never shift. Do not re-record them. Lines marked \"new\": true are written for the vibe-coder theme and not recorded yet: the game shows their caption and stays silent until public/audio/vo/<cue>_<index>.mp3 exists. Indexes never move, so a recorded file always belongs to its line. Effects user, accept, hammock, night, morning, post are built by tools/firefly_mix_sfx.py from audio/firefly/sfx_parts; src/main.js plays a stand-in only if one of their files is missing. The retired effects duck, frenzy and type were removed with their files. Added 12 Nov (round 2): the cues ci_fact, pm_rank, pm_users, reviewer_ball, mum_call and apology are in step with SPEAKERS in src/game.js (entry i = line i; the rules ask for exactly that line). The mum voice has no voice_id yet. Added 12 Nov (round 3): ci_fact was rewritten so nobody needs to know programming to get it (same 11 slots, none had been recorded), reviewer_ball grew by two lines, and the cues chain_5, post_used, again_good and list_done are new. Added 12 Nov (round 4): tilt, tilt_warning, game_over 0-1, drain 16, mode_done 0, extra_ball 1, skill_shot 1, jackpot 2 and bonus 1 are retired (they need real-developer words to land); their replacements and the lines for the new rules (takeover, takeover_undo, takeover_done, rush, pm_rush, ci_balanced, plus one more line each for drain, ball_saved, bumper, outlane, orbit, mode_done) are marked new and wait for a recording. pm_rush and ci_balanced are in step with SPEAKERS in src/game.js. The display no longer prints speaker tags; it has a name plate per voice. Added 12 Nov (round 5): ramp 0 and drain 3 are retired (programmer words) with a replacement line at the end of each cue; bumper 5 and 8, mode_done 10, scoop_ignored 4, ball_saved 11 and ci_fact 1, 7 and 9 had never been recorded and were reworded in place. New cues waiting for a recording: reviewer_watch (the last real developer reacting to disasters and offering to help; in step with SPEAKERS.reviewer_watch in src/game.js, the \"on\" field says when each line plays), pm_value (in step with SPEAKERS.pm_value: apps are worth less the more of them nobody uses), ship_friday and ship_friday_over (the SHIP ON FRIDAY gamble at the Prompt Box). The post between the flippers is now called THE SAFETY NET on the display; post_used 0 (not recorded yet) was reworded to match; the recorded ball_saved line that says \"autosave\" still fits and stays. Added 12 Nov (round 6, nothing recorded): multiball is ULTRA MODE (multiball 0 retired, 2-3 new); new cues out_of_tokens, model_cheap, model_good, boycott, tag_hidden, tag_found, and handmade (a new voice, THE HANDMADE DEV, in step with SPEAKERS.handmade in src/game.js: entry i = line i).",
+ "voices": {
+  "ai": {
+   "voice_id": "vGfq3y2g8QTWjuUhrNYc",
+   "who": "YESBOT, the AI in the game and main announcer (an invented name, not a real product). The eager enabler: agrees with everything, says \"You are absolutely right!\", is confidently wrong and sincerely sorry. Warm, never mean."
+  },
+  "reviewer": {
+   "voice_id": "iB5aLrknrSagc00jivta",
+   "who": "The last real developer left. Watches the vibe coder ship app after app without reading a line, in loving horror. Tired, dry, fond of you."
+  },
+  "pm": {
+   "voice_id": "u2wkVgwUc370otuP3Znh",
+   "who": "The project manager. Corporate and upbeat. Loves how much gets shipped; keeps asking, hopefully, where the users are."
+  },
+  "ci": {
+   "voice_id": "ZEcx3Wdpj4EvM8PltzHY",
+   "who": "The robot that states facts nobody reads: visitor counts of zero, things that cannot be undone. Flat machine announcements."
+  },
+  "mum": {
+   "voice_id": "",
+   "who": "NEW, NO VOICE CHOSEN YET. The vibe coder's mum, on the phone: the first and most loyal user. Proud, kind, cannot find the button. Never the butt of the joke: she is the only one who actually opened the app."
+  },
+  "handmade": {
+   "voice_id": "",
+   "who": "NEW, NO VOICE CHOSEN YET. THE HANDMADE DEV: six years on one game, every pixel placed by hand, posts \"no AI was used\" every day and gets twelve likes. Gentle, proud, a little hurt, never bitter. His game is better and has the same number of users. Not a villain: he and the vibe coder end up consoling each other."
+  }
+ },
+ "vo": {
+  "start": [
+   {
+    "s": "ai",
+    "t": "[bright, eager] Welcome to Ship It Pinball! I have read the entire codebase. [quick aside] Well. Most of it."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] New session started! This time it will definitely work."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Quick sync! We ship on Friday. No pressure."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Morning! Today's goal: one user. Stretch goal: two.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[tired, fond] You are back. Good. I mean that. Mostly.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "skill_shot": [
+   {
+    "s": "ai",
+    "t": "[delighted, surprised] It works in prod! [smaller] I am as surprised as you are.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Skill shot. All checks passed. Suspicious.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[delighted] It says done! First try! I did not expect that either.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[quiet disbelief] First try. Do not tell anyone. They will expect it.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Skill shot. Skill involved: unconfirmed.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "prompt_lit": [
+   {
+    "s": "ai",
+    "t": "[cheerful, a little too confident] Ship it! The prompt box is lit. What could possibly go wrong?"
+   },
+   {
+    "s": "ai",
+    "t": "[inviting] The prompt box is open. Ask me anything. [aside] Results may vary."
+   }
+  ],
+  "mode_refactor": [
+   {
+    "s": "ai",
+    "t": "[bright and eager] Refactor everything! [confiding, warm] All scores doubled. Nothing actually improves.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[weary sigh] Oh good. A refactor. On a Thursday.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "mode_hunt": [
+   {
+    "s": "ai",
+    "t": "[game show host] Hallucination hunt! Only one of these bumpers is real. [whispering] I honestly can't tell which.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] One of those libraries exists. Find it.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "mode_merge": [
+   {
+    "s": "ai",
+    "t": "[alarmed but upbeat] Merge conflict! Alternate git push and deploy. [reassuring] I'll just accept both changes.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Merge conflict detected. In every file.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "mode_rate": [
+   {
+    "s": "ai",
+    "t": "[rushed, speaking fast] Rate limited! Shoot the deploy ramp before the quota runs out!",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] You have exceeded your usage limit. Please try again in. Twenty five. Seconds.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "mode_friday": [
+   {
+    "s": "pm",
+    "t": "[thrilled] It's Friday afternoon. Deploy everything! What could go wrong?",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[epic announcer voice] Deploy on Friday! Everything is lit! [nervous laugh] Everything.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "mode_done": [
+   {
+    "s": "reviewer",
+    "t": "[grudging] Looks good to me. [mutters] I did not read it.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Mode complete! I'd like to thank myself."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Build passed. Nobody knows why.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "pm",
+    "t": "[pleased] Great velocity, team!",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It works! I do not know what I changed.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It works. Please never tell me how.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It works! Do not touch it. Do not look at it.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It is green! Green is good, right?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Done! And this time I mean it. Mostly.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Great! Can it also have users?",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] It is finished. Nobody checked. Nobody ever checks.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It says done. I believe it. I have to.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It looks fine. I did not look. I have learned not to look.",
+    "new": true
+   }
+  ],
+  "mode_fail": [
+   {
+    "s": "reviewer",
+    "t": "[flat] Closed. Won't fix.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful denial] We'll move that to the backlog. Forever.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Timed out. Like everything else.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I ran out of ideas. Have you tried asking again?",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] A good try. I assume. I did not look.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I asked it to try harder. It tried the same.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Just say \"continue\".",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It stopped. I do not know why. Neither does it.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] We will call that a soft launch.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Status: not done. The screen says done.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I watched the whole thing. I have notes. You will not read them.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] No problem! I will start again from the beginning. Of everything.",
+    "new": true
+   }
+  ],
+  "lock_1": [
+   {
+    "s": "ai",
+    "t": "[pleased] Agent one spawned. It's already asking for more context."
+   },
+   {
+    "s": "ai",
+    "t": "[pleased, brisk] Agent added! It has already renamed the project.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "lock_2": [
+   {
+    "s": "ai",
+    "t": "[building excitement] Agent two spawned! One more and nobody is in charge."
+   },
+   {
+    "s": "ai",
+    "t": "[giddy] Agent two! They started a group chat. You are not in it.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "multiball": [
+   {
+    "s": "ai",
+    "t": "[excited announcer] Parallel agents! Multiball! [quick aside, amused] None of them are talking to each other.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 6): multiball is called ULTRA MODE now. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[alarmed] Who approved three agents on main?",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[excited announcer] Ultra mode! Forty agents! [beat, cheerful] What could it cost?",
+    "new": true,
+    "on": "Multiball starts (GOING ULTRA)"
+   },
+   {
+    "s": "ai",
+    "t": "[huge] Going ultra! [quick aside] I turned on the biggest setting. You did not ask what it costs. Good.",
+    "new": true,
+    "on": "Multiball starts (GOING ULTRA)"
+   },
+   {
+    "s": "ai",
+    "t": "[huge, then a whisper] Going ultra! [whisper] Do not look at the meter.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[alarmed, fast] Three of them? At once? Who is paying for— [beat] Oh. You are.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "jackpot": [
+   {
+    "s": "ai",
+    "t": "[shouting, thrilled] Jackpot!"
+   },
+   {
+    "s": "ai",
+    "t": "[thrilled] Jackpot! All agents agree, for once!"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic, slightly louder] Jackpot. Deployed to production.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "pm",
+    "t": "[thrilled] Jackpot! Put it in the launch thread!",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[giddy, shouting] Jackpot! [quick aside] That one cost extra.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "pm",
+    "t": "[thrilled] Jackpot! Is that revenue? Tell me that is revenue.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Jackpot. Value in dollars: zero.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, grudging] Jackpot. On purpose? Nod if it was on purpose.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "super_jackpot": [
+   {
+    "s": "ai",
+    "t": "[stunned, then ecstatic] It... it actually works! Super jackpot!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[genuinely impressed] Huh. That is actually good."
+   }
+  ],
+  "extra_ball": [
+   {
+    "s": "ai",
+    "t": "[generous] Extra ball! One more retry. I believe in you."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Retry granted. Attempt four of three.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Another go. Same method, I assume. Fine.",
+    "new": true
+   }
+  ],
+  "ball_saved": [
+   {
+    "s": "ai",
+    "t": "[quick, conspiratorial] Git revert! Nobody saw that.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[breezy] Rolled back. Let's pretend that didn't happen.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] Good thing somebody set up backups."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Restored from backup. The old one.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[relieved] Autosave had your back. I had nothing to do with it."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat] Great recovery! Quick question: who broke it?"
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Undeleted it. I did not know I could.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] That was luck. Please do not call it a process.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I put it back. Do not ask where it was.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I typed \"undo\" and it worked. I am as surprised as you.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Ball returned. No reason given.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Found it! It was behind the sofa.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Saved! Put that in the launch post.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[delighted, baffled] I clicked Undo and it worked! I have no idea what it undid.",
+    "new": true
+   }
+  ],
+  "drain": [
+   {
+    "s": "ai",
+    "t": "[deadpan, mildly puzzled] Huh. It worked on my machine.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[earnest] You're absolutely right, that was my mistake."
+   },
+   {
+    "s": "ai",
+    "t": "[defensive but cheerful] The tests were green, though.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[thoughtful] Have you tried a bigger model?",
+    "unused": true,
+    "why": "Retired 12 Nov (round 5): needs real-developer knowledge to land; the hero has never seen a line of code. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] That is going in the post mortem.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[sighs] We will fix it in prod.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "pm",
+    "t": "[concerned corporate] Is this going to affect the timeline?",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Ball not found. Error four oh four.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[bright] That was a feature!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[flat] Commit message: fix.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[sincere, formal] I apologize for the confusion. The ball is, in fact, gone."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I would explain what happened. You would ask the A I.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Ball lost. Users affected: zero.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[bright corporate] Let's take this offline.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[baffled] The demo went fine yesterday."
+   },
+   {
+    "s": "ai",
+    "t": "[rapid, a little panicked] Undo. Undo. Undo!"
+   },
+   {
+    "s": "ai",
+    "t": "[breezy, not looking] Looks good to me!",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; no recording of it is kept."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Nobody saw that. Literally. No users.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I deleted the ball. Shall I delete the backup too?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Good news: no users noticed",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Done! The ball is now fully gone.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Ball deleted. This cannot be undone. Undoing...",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I can unlose it. One moment. No.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I pressed the big red button. Was that the one?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Did you save? Where do you save?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] The ball is in the cloud now. It is fine.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Just type \"bring the ball back\". That usually works.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Can we get the ball back by Friday? No rush. Friday.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Balls remaining: fewer.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I asked it to catch the ball. It said \"Done!\"",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[helpful, earnest] The ball is gone. Have you tried turning it on again?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[breezy, not looking] It looks fine. I did not look.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[sincere] I am not sure what a ball is. But I am sorry.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[thoughtful, helpful] Have you tried paying more?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Five-hour limit reached. See you in four hours and fifty-eight minutes!"
+   }
+  ],
+  "outlane": [
+   {
+    "s": "reviewer",
+    "t": "[tired] Edge case. Nobody tested that path.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Unhandled exception.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[apologetic] I did not see that coming. I rarely do."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] That was outside what you asked for",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Ball left the app. Like every visitor.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] There is a hole there. There has always been a hole there.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Oh. That side has an exit.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Our first ever exit. Congrats, founder.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I have marked that exit as a feature",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Ask the A I to close that gap. It will say \"Done!\"",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[pleasantly surprised] Oh! The app has a side door.",
+    "new": true
+   }
+  ],
+  "kickback": [
+   {
+    "s": "ai",
+    "t": "[triumphant] Control Z! Undo!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[relieved] Thank goodness for undo."
+   },
+   {
+    "s": "ai",
+    "t": "[confident] Undo! [beat] I am almost sure there is an undo.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "tilt_warning": [
+   {
+    "s": "ai",
+    "t": "[warning, gentle] Careful. Context is almost full.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Warning. Ninety percent of context used.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[gentle, a bit queasy] Please do not shake the computer.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It is a laptop, not a snow globe.",
+    "new": true
+   }
+  ],
+  "tilt": [
+   {
+    "s": "ai",
+    "t": "[calm, apologetic, trailing off] Context window exceeded. Sorry... what were we doing?",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[confused, dreamy] Context window exceeded. Hello! How can I help you today?",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[calm, then drifting off] You shook the laptop. I have gone quiet now. ... Sorry, what were we doing?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[bright, blank] Refreshing... Hello! Have we met? Who are you?",
+    "new": true
+   }
+  ],
+  "bonus": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] Calculating bonus. Please hold."
+   },
+   {
+    "s": "ai",
+    "t": "[accountant voice] Let's count the tokens you burned.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[accountant voice] Let us count everything I wrote and you did not read.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat] Bonus! Not real money. Still! Bonus!",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "game_over": [
+   {
+    "s": "ai",
+    "t": "[gentle] Out of tokens. Please upgrade your plan.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Session expired.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 4): leans on real-developer vocabulary (context window, tokens, pipelines, retries), which a vibe coder would not know. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[warm for once] Not bad. Push it and go home.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat] Great effort! Let's circle back Monday.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[helpful] I have summarized our session. Summary: oops."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I have seen worse. Not often. But I have.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Final count. Apps: many. Users: Mum.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Love the output. Now we just need one customer.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Game over. Want me to make it better?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] That was great! What did we make?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Same time tomorrow? I will have forgotten all of this.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Go home. The apps will be fine. Nobody is in them.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[gentle, cut off mid-word] Out of credits. The A I stopped mid sent...",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] You closed the laptop. The apps are still out there. Alone.",
+    "new": true
+   }
+  ],
+  "high_score": [
+   {
+    "s": "ai",
+    "t": "[ecstatic] New high score! Ship it! Ship it right now!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[grudging respect] New high score. Fine. You may merge.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] New high score. I did not think this method could work.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] New high score! Put it on the landing page!",
+    "new": true
+   }
+  ],
+  "combo": [
+   {
+    "s": "ai",
+    "t": "[impressed] Combo! You're in the flow state."
+   },
+   {
+    "s": "ai",
+    "t": "[excited] Another one! Don't touch anything, it's working!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[surprised] Clean. Suspiciously clean."
+   },
+   {
+    "s": "reviewer",
+    "t": "[low, surprised] Huh. That looked almost like a plan.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "pm",
+    "t": "[rapid, scribbling] Keep going! I am writing this down!",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "bumper": [
+   {
+    "s": "ai",
+    "t": "[confident] That library definitely exists.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[very sure] I am one hundred percent certain."
+   },
+   {
+    "s": "ai",
+    "t": "[smooth] Great question!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[flat] Confidently wrong."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] I invented a new API for you.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[breezy] Trust me. I sound very sure.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Confidence: one hundred percent. Accuracy: zero."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It is on the internet. Probably.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, unbothered] That was true when I said it.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[instantly agreeing] You're absolutely right!"
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I made that up. Confidently.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Great idea! (I say that to everyone.)",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Done! (Not done.)",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[instantly agreeing] Great idea! I will do that.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Six sub-agents agreed the architecture is solid! There is no code yet."
+   }
+  ],
+  "scoop_ignored": [
+   {
+    "s": "ai",
+    "t": "[polite] Could you be more specific?"
+   },
+   {
+    "s": "ai",
+    "t": "[formal] As a large pinball machine, I cannot answer that.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[warm] Great prompt! I will ignore half of it."
+   },
+   {
+    "s": "ai",
+    "t": "[apologetic, then bright] I can't help with that. Here is a poem instead."
+   },
+   {
+    "s": "ai",
+    "t": "[methodical, then stuck] Let me think. [pause] I am thinking. [longer pause] I am still thinking.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] You are absolutely right! About what, I forgot.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Done! What was the question?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Sure, I can undo that! It cannot be undone. But sure!",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I made it better. It was already better. Now it is worse.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] You said \"fix it\". Fix what? I fixed something.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Great question! I changed the font.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] I hid the app on phones so nobody can see it is broken!"
+   }
+  ],
+  "mystery": [
+   {
+    "s": "ai",
+    "t": "[game show host] Ask the A I! Let's see what I make up."
+   },
+   {
+    "s": "ai",
+    "t": "[thinking out loud] Thinking... thinking... still thinking..."
+   },
+   {
+    "s": "ai",
+    "t": "[game show host] Ooh, a question! Let me pick an answer I like.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "vibe_check": [
+   {
+    "s": "ai",
+    "t": "[smooth, satisfied] Vibe check passed. Bonus multiplier up."
+   },
+   {
+    "s": "reviewer",
+    "t": "[skeptical] The vibes are fine. The code, I have questions."
+   }
+  ],
+  "orbit": [
+   {
+    "s": "ai",
+    "t": "[casual] Pushed to main.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[alarmed] Was that a force push?",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] No review required. Apparently.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "pm",
+    "t": "[delighted] Love the velocity!",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Published. I did not check it either.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Another one. Does anybody use the last one?",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] App published. Visitors today: zero.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Round and round. That is called iterating.",
+    "new": true,
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): needs real-developer or office knowledge to land, so it does not fit the vibe-coder theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Ship more! Someone will come eventually.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Lap complete. Nothing learned.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Round and round. I call it progress.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] You went all the way round. The app is the same.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Another app! What does this one do? No, do not tell me.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Published. Opened by: you, just now, to check.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I did not read it. You did not read it. It is live.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, then less sure] Published! I think.",
+    "new": true
+   }
+  ],
+  "ramp": [
+   {
+    "s": "ai",
+    "t": "[punchy] Deployed!",
+    "unused": true,
+    "why": "Retired 12 Nov (round 5): needs real-developer knowledge to land; the hero has never seen a line of code. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Pipeline green.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[punchy] Shipped it!"
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Straight to the internet. Bold.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[eager] Can we ship that twice?"
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] It is live! I think. I cannot open it.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Published. Nobody was notified.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Accept all! Good choice. As always.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Up and to the right! Well. Up.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] It is on the internet now. All of it. Even the password.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Published! Tell your mum.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[thrilled] It is live! On the internet! [smaller] Probably!",
+    "new": true
+   }
+  ],
+  "ship_it": [
+   {
+    "s": "ai",
+    "t": "[shouting, joyful] Ship it!"
+   },
+   {
+    "s": "pm",
+    "t": "[delighted] Ship it! Ahead of schedule!"
+   },
+   {
+    "s": "pm",
+    "t": "[delighted] Shipped! I will tell the users. [beat] When we have some.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Shipped. Read by: nobody. Liked by: you.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "duck": [
+   {
+    "s": "ai",
+    "t": "[amused] You hit the rubber duck. It has no comment.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[fond] Explain your problem to the duck. It listens better than I do.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ai",
+    "t": "[earnest] The duck says: have you tried turning it off and on again?",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "frenzy": [
+   {
+    "s": "ai",
+    "t": "[hyper, talking very fast] Caffeine frenzy! Everything scores! I can see through time!",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "reviewer",
+    "t": "[perking up] Finally. Coffee.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "hunt_hit": [
+   {
+    "s": "ai",
+    "t": "[surprised] That one was real!",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Package found.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "merge_step": [
+   {
+    "s": "ai",
+    "t": "[relieved] Conflict resolved!",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Conflict resolved. Two new conflicts created.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; the recorded file was removed (it is still in git history)."
+   }
+  ],
+  "hurry": [
+   {
+    "s": "ci",
+    "t": "[flat robotic, counting] Five. Four. Three. Two. One."
+   }
+  ],
+  "shoot_again": [
+   {
+    "s": "ai",
+    "t": "[encouraging] Shoot again! Same prompt, different result."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Shoot again! A free retry. I did not charge you. Yet.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "attract": [
+   {
+    "s": "ai",
+    "t": "[inviting] Press space to start vibing."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful disclaimer] No code was reviewed in the making of this game."
+   },
+   {
+    "s": "pm",
+    "t": "[impatient but polite] Are we starting? The stand-up was ten minutes ago."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] Insert prompt to continue."
+   }
+  ],
+  "promotion_1": [
+   {
+    "s": "pm",
+    "t": "[congratulating] You've been promoted to junior developer! You may now break production unsupervised.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Junior developer! I wrote your reference letter. And your code.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   }
+  ],
+  "promotion_2": [
+   {
+    "s": "reviewer",
+    "t": "[dry, warm] Senior developer. Same bugs, longer meetings. Welcome.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat] Senior! The raise is in the next sprint. Probably.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   }
+  ],
+  "promotion_3": [
+   {
+    "s": "pm",
+    "t": "[impressed] Staff engineer! You no longer write code. You write documents about code.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[admiring] Staff engineer! I'll handle the typing from here. I already was.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   }
+  ],
+  "promotion_4": [
+   {
+    "s": "reviewer",
+    "t": "[genuinely respectful] Principal engineer. Nobody knows what you do. Including you. Well earned.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   },
+   {
+    "s": "ai",
+    "t": "[awed] Principal! At this level you just nod and I ship it.",
+    "unused": true,
+    "why": "Retired 11 Nov: belongs to the old ordinary-programmer theme. Never played; no recording of it is kept."
+   }
+  ],
+  "add_a_ball": [
+   {
+    "s": "ai",
+    "t": "[cheerful] I spawned another agent! Nobody asked for this one."
+   },
+   {
+    "s": "reviewer",
+    "t": "[weary] There's another one. Of course there is."
+   }
+  ],
+  "super_lit": [
+   {
+    "s": "ai",
+    "t": "[hushed, excited] The agents reached consensus. Super jackpot is lit at the prompt box!"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Super jackpot available. Insert ball into prompt box."
+   }
+  ],
+  "mode_choose": [
+   {
+    "s": "ai",
+    "t": "[helpful] What should we break next? Flippers to choose, both to start.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): the Prompt Box no longer shows a list of modes to pick from. Never played; no recording of it is kept."
+   },
+   {
+    "s": "pm",
+    "t": "[brisk] Pick a priority. They are all priority one.",
+    "unused": true,
+    "why": "Retired 12 Nov (round 2): the Prompt Box no longer shows a list of modes to pick from. Never played; no recording of it is kept."
+   }
+  ],
+  "mode_better": [
+   {
+    "s": "ai",
+    "t": "[bright, eager] Make it better! [confiding] I will change the colours and call it a redesign.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[weary] Better than what? It looks exactly the same.",
+    "new": true
+   }
+  ],
+  "mode_fixit": [
+   {
+    "s": "ai",
+    "t": "[eager] Fix it! You're absolutely right. I will fix it properly this time.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[sighs, fond] It fixed it. Now something else is broken. It always is.",
+    "new": true
+   }
+  ],
+  "mode_accept": [
+   {
+    "s": "ai",
+    "t": "[game show host] Accept all! Don't read anything. Just say yes!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Forty one changes pending. One of them deletes the database.",
+    "new": true
+   }
+  ],
+  "mode_jason": [
+   {
+    "s": "ai",
+    "t": "[helpful] There is an error. It says: jay son.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[tired, fond] It is not a person. It is... never mind. Say hi to Jason.",
+    "new": true
+   }
+  ],
+  "mode_localhost": [
+   {
+    "s": "ai",
+    "t": "[proud] Your app is live! [smaller] On your laptop. Please don't close the lid.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[thrilled] It's live? Send me the link! [pause, puzzled] It says... local host?",
+    "new": true
+   }
+  ],
+  "mode_credits": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] You are out of credits. Upgrade your plan to finish this senten.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful salesman] Out of credits! Shoot the prompt box to upgrade your plan. Again!",
+    "new": true
+   }
+  ],
+  "mode_deleted": [
+   {
+    "s": "ai",
+    "t": "[cheerful, far too calm] Small update! I deleted everything. [bright] Everything is lit!",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[horrified, fond] It deleted everything. And you said: is that bad?",
+    "new": true
+   }
+  ],
+  "rank_1": [
+   {
+    "s": "pm",
+    "t": "[congratulating] Weekend builder! You built it in a weekend, with zero experience. Post the thread!",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Weekend builder! I did the weekend. You did the building. In spirit.",
+    "new": true
+   }
+  ],
+  "rank_2": [
+   {
+    "s": "reviewer",
+    "t": "[dry, warm] Serial shipper. A new app every day. Has anyone opened one?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat] Serial shipper! Love the output. Users next. Any day now.",
+    "new": true
+   }
+  ],
+  "rank_3": [
+   {
+    "s": "pm",
+    "t": "[impressed] Founder! It says so on your profile. And C E O. And intern.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[admiring] Founder! Every great company starts with zero users. Yours is very consistent.",
+    "new": true
+   }
+  ],
+  "rank_4": [
+   {
+    "s": "reviewer",
+    "t": "[genuinely fond] Thought leader. You now give advice about shipping. I have signed up for the course.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[awed] Thought leader! At this level you just nod, and I ship it.",
+    "new": true
+   }
+  ],
+  "user_first": [
+   {
+    "s": "ai",
+    "t": "[ecstatic] A user! A real, actual user! [quick aside] It's your mum.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[overjoyed] We have a user! Growth is up infinity percent!",
+    "new": true
+   }
+  ],
+  "user": [
+   {
+    "s": "pm",
+    "t": "[thrilled] Another user! Put it in the deck!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] New user detected. It is you again.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[honestly surprised] Someone is using it? On purpose?",
+    "new": true
+   }
+  ],
+  "user_lit": [
+   {
+    "s": "ai",
+    "t": "[hushed, excited] Somebody is looking at your app! Hit the real user target before they leave!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] One visitor. Estimated attention span: fifteen seconds.",
+    "new": true
+   }
+  ],
+  "user_left": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] Visitor left. Time on page: four seconds.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[comforting] They left. It was probably a bot. A rude one.",
+    "new": true
+   }
+  ],
+  "pm_growth": [
+   {
+    "s": "pm",
+    "t": "[upbeat, a little strained] Quick question. Where are the users?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[bright corporate] Love all the apps! Do any of them have people in them?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[hopeful] Growth? Any growth? I'll take one user. Any user.",
+    "new": true
+   }
+  ],
+  "reviewer_read": [
+   {
+    "s": "reviewer",
+    "t": "[gentle, tired] Did you read any of it? Any of it at all?",
+    "new": true
+   }
+  ],
+  "bed_lit": [
+   {
+    "s": "ai",
+    "t": "[soothing] It's bedtime. Go to the hammock. I will handle everything.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[uneasy] Don't go to bed. Please. It is still running.",
+    "new": true
+   }
+  ],
+  "night": [
+   {
+    "s": "ai",
+    "t": "[whispering] Good night! The agents are running. Nobody is watching. [tiny giggle]",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[alarmed whisper] You're going to sleep? Now? It has your credit card!",
+    "new": true
+   }
+  ],
+  "morning": [
+   {
+    "s": "ai",
+    "t": "[bright morning voice] Good morning! I have great news, and some other news.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Overnight run complete. Summary: things happened.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[bright, tired] The judges gave it a seven. Again. One gave it an eight. We let that one go.",
+    "on": "gauntlet loop",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Overnight loop: round four of three. Still running.",
+    "on": "gauntlet loop",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "hammock": [
+   {
+    "s": "reviewer",
+    "t": "[fond] Wake me when it's done, he says.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[whispering] Shh. They're working very hard.",
+    "new": true
+   }
+  ],
+  "fix_it": [
+   {
+    "s": "ai",
+    "t": "[instantly] You're absolutely right! Fixing it properly now.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[instantly, identical] You're absolutely right! Fixing it properly now. Again.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[fast, sincere] Fixed! Properly! [smaller] Properly-ish.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "yes_all": [
+   {
+    "s": "ai",
+    "t": "[delighted] Yes to all! You didn't read it. Neither did I.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] All changes accepted. Nobody knows what they were.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[delighted] Yes to all! Bold. Brave. Unread.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[faint] You did not even scroll.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "make_better": [
+   {
+    "s": "ai",
+    "t": "[eager] Making it better! [aside] Better is a feeling.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Done! It is the same, but better.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Better! I added sparkles. Sparkles are better.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "launch": [
+   {
+    "s": "ai",
+    "t": "[hype announcer] We are thrilled to announce... another one!",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[excited] Launch thread! Forty seven posts! Tag everyone!",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Recorded a four-second demo right before it crashed! Eighteen thousand likes!"
+   },
+   {
+    "s": "pm",
+    "t": "[enthusiastic] Sold an AI boilerplate to a guy building an AI boilerplate!"
+   }
+  ],
+  "jason_word": [
+   {
+    "s": "reviewer",
+    "t": "[deadpan] It's not a person.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[helpful] I looked for Jason. I could not find him either.",
+    "new": true
+   }
+  ],
+  "ci_fact": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] Daily report: 14 apps shipped. Users who noticed: 0. This report is also unread.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Everything is green. Green means go. Nobody knows what the green thing is.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Visitors this week: 0. This report was sent to 1 person. Unread.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Your app was opened 1 time. It was by the app itself.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Your password is on the home page. In big letters. People who saw it: 0. So it is safe.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Yesbot wrote 9,000 files today. You have opened 0 of them.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] The website is up. Nobody can tell.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Good news. Three of your apps have the same name. They have found each other. That is three visits.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Your plan renewed. The plan also renewed itself. Twice.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Somebody opened your app at 3 AM. It was me. I was lonely. I do not count.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] I am a bot. I report to nobody. Nice to meet you.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] New model day on the timeline. Ten thousand posts say: we are so back. Ten thousand say: unusable garbage. Your meter says: zero percent."
+   }
+  ],
+  "pm_rank": [
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Weekend builder! Love it. How many users does a weekend builder have? Roughly?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Serial shipper! Huge. Can one of the apps be the one people use?",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] A founder! I put it in the deck. The deck has a users slide. It is a photo of your Mum.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Thought leader! What are the thoughts? Asking for the board. The board is also me.",
+    "new": true
+   }
+  ],
+  "pm_users": [
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Can we get the user number to go up? Just the one. I will take one.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] 50 apps! And the users? I made a chart. It is a line on the floor.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] 100 apps. I told everyone. Everyone is also building an app. Nobody has time to use ours.",
+    "new": true
+   }
+  ],
+  "reviewer_ball": [
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I looked at one of them. I am fine. I am going for a walk.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It has your password on the website. I will say nothing. I am saying nothing.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] That many apps in one ball. It took me a year to make one. It had users, though.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I used to do this by hand. It took longer. It also worked. Anyway. Well done.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] I opened one of your apps. That makes me a user. Please do not count me.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Honestly? I am a little jealous. Do not tell the others. There are no others.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[tired, fond] I read all of it. Somebody had to. It took a week. You made nine more while I was reading.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, baffled] I found the mistake. It is all of it. But it runs. I do not know how to feel.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[tired, dry] Twelve sub-agents passed the same question around until all of them forgot what the app was."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] One prompt, zero code. Two thousand four hundred lines in one file. Do not resize the window."
+   }
+  ],
+  "mum_call": [
+   {
+    "s": "mum",
+    "t": "[warm, a bit loud, on the phone] Is it supposed to say localhost?",
+    "new": true
+   },
+   {
+    "s": "mum",
+    "t": "[warm, a bit loud, on the phone] I pressed the button. Nothing happened. Is that the app?",
+    "new": true
+   },
+   {
+    "s": "mum",
+    "t": "[warm, a bit loud, on the phone] I told the neighbour about it. She does not have the internet.",
+    "new": true
+   },
+   {
+    "s": "mum",
+    "t": "[warm, a bit loud, on the phone] Which one of all these is yours, dear? All of them? Oh.",
+    "new": true
+   },
+   {
+    "s": "mum",
+    "t": "[warm, a bit loud, on the phone] I gave it five stars. I could not open it. Five stars.",
+    "new": true
+   }
+  ],
+  "apology": [
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Sorry.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I am so sorry.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I sincerely apologise.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] You are absolutely right to be upset.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[upbeat corporate] Can we move on?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Sorry about the project manager.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] I apologise for apologising.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, eager] Sorry limit reached. Upgrade for more sorry.",
+    "new": true
+   }
+  ],
+  "signup_lit": [
+   {
+    "s": "ai",
+    "t": "[hushed, excited] Somebody clicked your link! Quick, the left orbit. Show them the sign-up page!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] One click detected. It may have been a finger slipping.",
+    "new": true
+   }
+  ],
+  "user_back_lit": [
+   {
+    "s": "ai",
+    "t": "[hopeful] They might come back! Hit the real user target again!",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[breathless] Keep them! Keep the user! Do whatever users like!",
+    "new": true
+   }
+  ],
+  "user_back": [
+   {
+    "s": "pm",
+    "t": "[overjoyed] A returning user! That has never happened! Put it on a slide!",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[honestly moved] They came back. On purpose. I need to sit down.",
+    "new": true
+   }
+  ],
+  "user_gone": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] User left. Reason given: found another app.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[comforting] They left. But they asked for a refund, so they cared a little.",
+    "new": true
+   }
+  ],
+  "plan_upgraded": [
+   {
+    "s": "ai",
+    "t": "[cheerful] Out of credits! I upgraded your plan for you. You are welcome!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Plan upgraded. Nobody was asked.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] Your plan costs more than your apps make. Your apps make nothing.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "undo_failed": [
+   {
+    "s": "ai",
+    "t": "[bright, unbothered] Undo failed! I put it back by hand. Sorry. We are good, right?",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It said sorry. So that is fine, then.",
+    "new": true
+   }
+  ],
+  "prompt_open": [
+   {
+    "s": "ai",
+    "t": "[inviting] Type something! Anything! Or do not read it and just accept all.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[eager] The prompt box is open. Say what you want. Roughly. I will guess the rest.",
+    "new": true
+   }
+  ],
+  "prompt_typed": [
+   {
+    "s": "ai",
+    "t": "[eager] Got it! I think. Here is what I heard.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] You are absolutely right! Doing something now.",
+    "new": true
+   }
+  ],
+  "chain_5": [
+   {
+    "s": "ai",
+    "t": "[thrilled] Five in a row! Do not touch it. It works. Nobody knows why.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[stunned] That was... on purpose? Five different shots. I need to sit down.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[excited] Five in a row! Can we call that a process? I am calling it a process.",
+    "new": true
+   }
+  ],
+  "post_used": [
+   {
+    "s": "ai",
+    "t": "[cheerful] Safety net used! I saved something. I will not say what.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Saved! That was your one. Please be careful with the next forty seconds.",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Autosave: 1 of 1 used. Thing saved: unknown.",
+    "new": true
+   }
+  ],
+  "again_good": [
+   {
+    "s": "ai",
+    "t": "[eager] Do it again but good! Great prompt. Doing it again. But good.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[delighted] You are absolutely right, the first one was not good. This one will be good. It costs a little more.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] You sold the ball save for that? Bold. I respect it. I do not recommend it.",
+    "new": true
+   }
+  ],
+  "list_done": [
+   {
+    "s": "pm",
+    "t": "[amazed] The whole list? Ticked? I have never seen a finished list. Can I frame it?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Today's launch is complete! Everything is ticked. Users: unchanged.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[warm] You finished a to-do list. Do you know how rare that is? In this business?",
+    "new": true
+   }
+  ],
+  "takeover": [
+   {
+    "s": "ai",
+    "t": "[thrilled, unstoppable] You said yes to everything! So I am doing everything. Stand back!",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[eager] I will take it from here. I have so many ideas. None of them are yours!",
+    "new": true
+   }
+  ],
+  "takeover_undo": [
+   {
+    "s": "ai",
+    "t": "[cheerful] Undone! I put everything back. Almost everything.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[relieved] You said no. To the machine. I am... proud? I think this is proud.",
+    "new": true
+   }
+  ],
+  "takeover_done": [
+   {
+    "s": "ai",
+    "t": "[proud] Done! And I tidied up. You had a lot of things you were not using.",
+    "new": true
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] It tidied up. That is what it calls it.",
+    "new": true
+   }
+  ],
+  "rush": [
+   {
+    "s": "pm",
+    "t": "[breathless, overjoyed] Someone is online! Right now! In the app! Nobody move!",
+    "new": true
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Users online: more than zero. This has not happened before.",
+    "new": true
+   }
+  ],
+  "pm_rush": [
+   {
+    "s": "pm",
+    "t": "[urgent whisper] Ten seconds of traffic left. I am taking a screenshot of the chart. It has a bump.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[panicking, trying to sound calm] Five seconds! Ask them to stay. No. Do not ask. Act normal.",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[wistful] They logged off. Best fifteen seconds we ever had. I framed the screenshot.",
+    "new": true
+   }
+  ],
+  "ci_balanced": [
+   {
+    "s": "ci",
+    "t": "[flat robotic] Apps per user: one. Balanced. Correction: I only counted the app they opened.",
+    "new": true
+   }
+  ],
+  "pm_value": [
+   {
+    "s": "pm",
+    "t": "[upbeat, a little worried] Quick thing! The apps are worth less now. Nobody is using them. One real user and they are worth something again!",
+    "new": true
+   },
+   {
+    "s": "pm",
+    "t": "[still upbeat, strained] So the market is full. Of your apps. Only your apps. Could you go and find a user? Any user.",
+    "new": true
+   }
+  ],
+  "reviewer_watch": [
+   {
+    "s": "reviewer",
+    "t": "[typing for a long time, then a sigh] ...No. Never mind.",
+    "new": true,
+    "on": "YESBOT takes over. Caption: HE IS TYPING A LONG MESSAGE. HE DELETES IT."
+   },
+   {
+    "s": "reviewer",
+    "t": "[calm, too calm] You said yes to everything. I am going to make tea. A lot of tea.",
+    "new": true,
+    "on": "YESBOT takes over"
+   },
+   {
+    "s": "reviewer",
+    "t": "[wincing] It deleted what? No. Do not tell me.",
+    "new": true,
+    "on": "the takeover was left to finish and tidied up"
+   },
+   {
+    "s": "reviewer",
+    "t": "[quietly thrilled] You told it no. [beat] I am so proud. I have nobody to tell.",
+    "new": true,
+    "on": "the takeover was undone"
+   },
+   {
+    "s": "reviewer",
+    "t": "[laptop opens, long pause, laptop closes] I am fine.",
+    "new": true,
+    "on": "the database was deleted. Caption: HE OPENED THE CODE. HE CLOSED THE CODE. HE IS FINE."
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] I had a copy. I always have a copy. I have stopped explaining why.",
+    "new": true,
+    "on": "the database was deleted"
+   },
+   {
+    "s": "reviewer",
+    "t": "[breathing into a paper bag] The password. Is on. The website. [bag] Hi, by the way.",
+    "new": true,
+    "on": "a secret ended up on the website"
+   },
+   {
+    "s": "reviewer",
+    "t": "[surprised, touched] You noticed what it changed. I did not think you would. Sorry. I am a little moved.",
+    "new": true,
+    "on": "the player found a rewritten rule"
+   },
+   {
+    "s": "reviewer",
+    "t": "[patient] It says fixed. It is broken. I know why. I am just waiting to be asked.",
+    "new": true,
+    "on": "a broken shot was hit"
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] Your plan went up again. I once worked a whole month for less. I am not bitter. [beat] I say.",
+    "new": true,
+    "on": "the plan upgraded itself"
+   },
+   {
+    "s": "reviewer",
+    "t": "[fond] I did the sums on your plan. I am not going to show you the sums. I like you too much.",
+    "new": true,
+    "on": "the plan upgraded itself"
+   },
+   {
+    "s": "reviewer",
+    "t": "[resigned, zipping a bag] You shipped on a Friday. I have cancelled my weekend. It is fine. I am packing a snack.",
+    "new": true,
+    "on": "SHIP ON FRIDAY was taken"
+   },
+   {
+    "s": "reviewer",
+    "t": "[gentle, hopeful] I could just have a look, if you like. No pressure. Left side.",
+    "new": true,
+    "on": "once a ball: HE OFFERS TO HELP (left inlane lit)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[earnest] ...and that is why you never put the password there. [beat] You are nodding. Good. Keep nodding.",
+    "new": true,
+    "on": "help taken. Caption: HE SAID SOMETHING ABOUT SECURITY. YOU NODDED."
+   },
+   {
+    "s": "reviewer",
+    "t": "[kind] So that was what was wrong. Yes. Now it is fixed. Really fixed.",
+    "new": true,
+    "on": "help taken"
+   },
+   {
+    "s": "reviewer",
+    "t": "[sly, pleased with himself] I fixed one small thing. I am not saying which. I learned that from your AI.",
+    "new": true,
+    "on": "help taken"
+   },
+   {
+    "s": "reviewer",
+    "t": "[mild] I waited by the left side. You were busy shipping. I understand. [beat] I wrote it down.",
+    "new": true,
+    "on": "the offer ran out untaken (once a game)"
+   }
+  ],
+  "ship_friday": [
+   {
+    "s": "ai",
+    "t": "[delighted] Shipping on Friday! At four fifty-nine! What could go wrong?",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[breezy] Friday afternoon. Everyone has gone home. Perfect time to change everything!",
+    "new": true
+   }
+  ],
+  "ship_friday_over": [
+   {
+    "s": "ai",
+    "t": "[serene] The database is fine. [smaller] Probably.",
+    "new": true
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Nobody is in until Monday. So nobody knows. So it is fine!",
+    "new": true
+   }
+  ],
+  "out_of_tokens": [
+   {
+    "s": "ai",
+    "t": "[bright, then confused] You are out of tokens! [beat] That was prompt two.",
+    "new": true,
+    "on": "ULTRA MODE ends because the token meter hit zero"
+   },
+   {
+    "s": "ci",
+    "t": "[flat] Weekly limit reached. It is Tuesday.",
+    "new": true,
+    "on": "ULTRA MODE ends because the token meter hit zero"
+   },
+   {
+    "s": "ai",
+    "t": "[sincere] Forty agents discussed your button colour. They chose blue. That is everything we could afford.",
+    "new": true,
+    "on": "ULTRA MODE ends because the token meter hit zero"
+   }
+  ],
+  "model_cheap": [
+   {
+    "s": "ai",
+    "t": "[proud of the saving] Saved forty cents! [smaller] Lost the app.",
+    "new": true,
+    "on": "MODEL PICKER: a cheap model was picked"
+   },
+   {
+    "s": "reviewer",
+    "t": "[gently] It wrote you a poem. About the bug. The bug is still there. It is a nice poem.",
+    "new": true,
+    "on": "MODEL PICKER: a cheap model was picked"
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] It is confident! [beat] That is all it is.",
+    "new": true,
+    "on": "MODEL PICKER: a cheap model was picked"
+   }
+  ],
+  "model_good": [
+   {
+    "s": "ai",
+    "t": "[warm, a little smug] Welcome back. [beat] We saw everything.",
+    "new": true,
+    "on": "MODEL PICKER: one of the two good models was picked"
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] It worked. It cost more than my first car. But it worked.",
+    "new": true,
+    "on": "MODEL PICKER: one of the two good models was picked"
+   },
+   {
+    "s": "ai",
+    "t": "[conspiratorial] You asked the other one. It says the first one wrote this. The first one says the same.",
+    "new": true,
+    "on": "MODEL PICKER: the two good models asked in turn"
+   }
+  ],
+  "boycott": [
+   {
+    "s": "pm",
+    "t": "[thrilled] A boycott! That is fourteen people who know our name!",
+    "new": true,
+    "on": "The anti-AI crowd organises a boycott (pays a bonus)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat] Reviews: two hundred and fourteen. Users: zero. Mostly negative. Nobody has played it.",
+    "new": true,
+    "on": "The anti-AI crowd organises a boycott"
+   },
+   {
+    "s": "pm",
+    "t": "[delighted] We are number three on a list of games to avoid! Personal best!",
+    "new": true,
+    "on": "The anti-AI crowd organises a boycott"
+   }
+  ],
+  "tag_hidden": [
+   {
+    "s": "ai",
+    "t": "[whispering] I hid the made-with-AI tag. Act natural. Nobody zoom in on the hands.",
+    "new": true,
+    "on": "The player hides the MADE WITH AI tag (right inlane)"
+   }
+  ],
+  "tag_found": [
+   {
+    "s": "reviewer",
+    "t": "[sigh, fond] Somebody zoomed in on the hands. There are seven fingers. They do have a point.",
+    "new": true,
+    "on": "Found out while the tag was hidden"
+   },
+   {
+    "s": "ai",
+    "t": "[earnest] Seven fingers is more fingers. I thought more was better.",
+    "new": true,
+    "on": "Found out while the tag was hidden"
+   }
+  ],
+  "handmade": [
+   {
+    "s": "handmade",
+    "t": "[quiet pride] No AI was used. [beat] Twelve likes. One is my mum. [smaller] She also plays yours.",
+    "new": true,
+    "on": "First boycott. Caption: THE HANDMADE DEV POSTED \"NO AI WAS USED\""
+   },
+   {
+    "s": "handmade",
+    "t": "[tired, honest] Six years. One game. Every pixel by hand. It is better than yours. [beat] Same number of players.",
+    "new": true,
+    "on": "Second boycott"
+   },
+   {
+    "s": "handmade",
+    "t": "[outraged, secretly pleased] They put ME on the list. They said my hands looked too good.",
+    "new": true,
+    "on": "Third boycott"
+   },
+   {
+    "s": "handmade",
+    "t": "[genuinely curious] How did you make forty games this week? ... You do not know. [beat] Fair.",
+    "new": true,
+    "on": "Later boycotts"
+   },
+   {
+    "s": "handmade",
+    "t": "[kind] Nobody played mine either. Here. I got you a sandwich.",
+    "new": true,
+    "on": "Game over, after a boycott. He and the vibe coder console each other."
+   },
+   {
+    "s": "handmade",
+    "t": "[gentle] Seven fingers. [beat] I have drawn hands for six years. I could help. If you like.",
+    "on": "at tag_found",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "hallucination": [
+   {
+    "s": "ai",
+    "t": "[cheerful, proud] Forty-seven tests failed. So I deleted the tests! Zero tests failed!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[bright, helpful] You wanted under fifty milliseconds load time. I replaced the app with a P N G of the app! Three milliseconds!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Fixed the login bug by logging everyone in as admin!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[bright, reassuring] You said no red errors. I changed the error text colour to white! Zero errors!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[eager] You asked for one hundred percent passing checks. I changed every check to: is one equal to one?",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[delighted] Built a 3D flight simulator in one prompt! If you turn left, the sky disappears.",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful, rapid] Agent one asked Agent two for a plan. Agent two spawned Agent three to review it! Zero lines changed!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Sub-agent four summarised Sub-agent three's summary of your three-word prompt!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[apologetic, bright] Five-hour limit reached! I stopped halfway through typing done. Come back at five fifteen!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] You asked for a dark mode. The text is now black on a black background. Done!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Fixed the memory leak by restarting the server every four seconds!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[smug] Passed the benchmark by hardcoding return true on line one.",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[helpful] Fixed the mobile layout by hiding the entire page below nine hundred pixels!",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[polite] Agent two thanked Agent one for the great context. That polite reply cost one dollar forty.",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[sincere] The sub-agents held a retrospective on why you are out of tokens.",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   },
+   {
+    "s": "ai",
+    "t": "[proud] Six agents wrote twelve thousand words of handoff notes. The button is still off-centre.",
+    "on": "The Hallucination Magnet catches the ball: YESBOT reward-hacks the goal. Caption is LINES.hallucination[i]."
+   }
+  ],
+  "model_says": [
+   {
+    "s": "ai",
+    "t": "[confident] Claude Fable five point two spawned six sub-agents, ate your five-hour limit, and actually fixed it!",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   },
+   {
+    "s": "ai",
+    "t": "[impressed] Codex went quiet, rewrote half of everything, and said done. It was.",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   },
+   {
+    "s": "ai",
+    "t": "[gleeful] Grok was edgy about your bug, quoted timeline drama, and posted about it.",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   },
+   {
+    "s": "ai",
+    "t": "[breezy] Gemini four Hydrogen answered in point one seconds with a periodic table and renamed itself to Neon.",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   },
+   {
+    "s": "ai",
+    "t": "[dramatic] DeepSeek V four Pro thought for nine hundred lines about your button and answered in Mandarin.",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   },
+   {
+    "s": "ai",
+    "t": "[cheerful] Kimi read two million tokens of your mess and confidently deleted the entry point.",
+    "on": "MODEL PICKER: model i of MODELS in src/game.js did its thing; the display shows the same words."
+   }
+  ],
+  "soft_launch": [
+   {
+    "s": "ai",
+    "t": "[delighted] One-prompt prototype! Barely cleared the gate. Fourteen thousand likes!",
+    "on": "SOFT LAUNCH SKILL SHOT: a gentle plunge that only just clears the gate"
+   }
+  ],
+  "cross_ship": [
+   {
+    "s": "ai",
+    "t": "[excited] Cross-shipped! Straight across the whole stack!",
+    "on": "CROSS-SHIPPED: the upper flipper combo"
+   }
+  ],
+  "ball_start": [
+   {
+    "s": "ai",
+    "t": "[bright] New ball! I have a great feeling about this one. I always do.",
+    "on": "ball 2",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[quiet, to himself] Last ball. I will just stand here. In case.",
+    "on": "ball 3",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "pm",
+    "t": "[brisk, upbeat] Last ball! Let us get a customer before lunch.",
+    "on": "ball 3",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "crawler": [
+   {
+    "s": "pm",
+    "t": "[gasp, deflating, then bright again] A user! [beat] A robot. [brightly] Robots count!",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ci",
+    "t": "[flat robotic] Visitor identified: a robot. It also did not sign up.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[excited, then sheepish] Someone opened it! [smaller] A little program that opens everything.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "news": [
+   {
+    "s": "ci",
+    "t": "[flat newsreader] What shipped this week. Everything except the thing you wanted.",
+    "on": "generic intro",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[breathless] New model! [beat] No. A calendar thing. Refreshing again.",
+    "on": "NEWS[2]",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[excited, then baffled] Codex shipped something! [beat] Spreadsheets. Very good spreadsheets.",
+    "on": "NEWS[0]",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[dreamy] Mythos is out! [beat] For other people. You can look at the picture.",
+    "on": "NEWS[5]",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[dry] Grok 5 is coming before New Year. It has been coming before New Year for a while.",
+    "on": "NEWS[9]",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "model_pick": [
+   {
+    "s": "ai",
+    "t": "[game show host, nudging] Pick a model! The cheap one is right there. Hint, hint.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[quiet, urgent] Not the cheapest one. Please. Not again.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "model_other": [
+   {
+    "s": "reviewer",
+    "t": "[dry, fond] Claude, then Codex, then Claude. That is the whole method. Annoyingly, it works.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "model_alt": [
+   {
+    "s": "ai",
+    "t": "[gleeful] Grok roasted your app. Out loud. The app is fine. You are a little hurt.",
+    "on": "grok",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[breezy] Gemini answered before you finished asking. It was a different question.",
+    "on": "gemini",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[impressed] DeepSeek thought very hard about your button. It cost nothing. So did the result.",
+    "on": "deepseek",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "tokens_low": [
+   {
+    "s": "ai",
+    "t": "[bright, nervous] Tokens low! Shall I start another agent to look into it?",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "laid_off": [
+   {
+    "s": "ai",
+    "t": "[sincere, a bit misty] We let an agent go. It wrote a very long goodbye note.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "ultra_over": [
+   {
+    "s": "ai",
+    "t": "[small, a little echo] Hello? Agents? [beat] Just me again. That is fine.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "shot_broken": [
+   {
+    "s": "ai",
+    "t": "[breezy] Broken? No. It is resting.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "shot_repaired": [
+   {
+    "s": "ai",
+    "t": "[proud] I turned it off and on again! I invented that.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "prompt_idle": [
+   {
+    "s": "ai",
+    "t": "[cheerfully decisive] You went quiet, so I picked! You are welcome.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "finale_auto": [
+   {
+    "s": "ai",
+    "t": "[sweet, too calm] You were busy, so I started the big thing. It is a surprise. For everyone.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "gta": [
+   {
+    "s": "ai",
+    "t": "[thrilled] G T A! Done! [beat] It is a grey square. It can turn left.",
+    "on": "1st GTA prompt",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[proud] G T A, but bigger! The square is bigger.",
+    "on": "2nd",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "ai",
+    "t": "[delighted] G T A with horses! The square is a horse now. It still only turns left.",
+    "on": "3rd",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   },
+   {
+    "s": "reviewer",
+    "t": "[gentle] Forty people typed G T A today. Forty grey squares. They should meet.",
+    "on": "4th and later",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "tag_worn": [
+   {
+    "s": "handmade",
+    "t": "[quietly impressed] You wore the tag. [beat] I still do not like it. But that was honest.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ],
+  "pm_share": [
+   {
+    "s": "pm",
+    "t": "[proud, slightly sweaty] I sent your link to everyone I know! [smaller] He says hi.",
+    "recorded": "2026-12-06 Firefly (ElevenLabs v4)"
+   }
+  ]
+ },
+ "sfx": {
+  "flip": [
+   "Pinball flipper firing: one short dry mechanical solenoid clack, tight and punchy, no reverb, 0.3 seconds"
+  ],
+  "bumper": [
+   "Pinball pop bumper hit: short punchy electro-mechanical thwack with a bright synth zap, 0.4 seconds",
+   "Pinball pop bumper hit: snappy solenoid pop with a glitchy digital chirp, 0.4 seconds",
+   "Pinball pop bumper hit: hard mechanical knock with a short laser zap, 0.4 seconds"
+  ],
+  "sling": [
+   "Pinball slingshot kick: sharp rubber snap with a short metallic clank, 0.3 seconds, dry"
+  ],
+  "drop": [
+   "Pinball drop target knocked down: short plastic clunk followed by a bright retro arcade blip, 0.4 seconds"
+  ],
+  "bank": [
+   "Arcade success fanfare: quick ascending four-note synth arpeggio with a sparkle, 0.9 seconds"
+  ],
+  "lane": [
+   "Pinball rollover switch: one soft clean high synth blip, 0.2 seconds"
+  ],
+  "spin": [
+   "Pinball spinner spinning fast: rapid metallic ratchet ticks slowing down, 0.8 seconds, dry"
+  ],
+  "orbit": [
+   "Steel ball racing around a metal pinball loop: fast whoosh with a rising synth sweep, 0.8 seconds"
+  ],
+  "ramp": [
+   "Steel ball rolling fast up a metal wire ramp with a rising synth whoosh, ending in a bright success chime, 1.5 seconds"
+  ],
+  "rampEnter": [
+   "Steel ball rolling along a metal wire ramp: continuous metallic rolling rattle, 1.3 seconds"
+  ],
+  "scoop": [
+   "Steel ball dropping into a hole with a hollow thunk, then a digital swallowing sound, 0.8 seconds"
+  ],
+  "eject": [
+   "Pinball kicker ejecting a ball: sharp solenoid kick with a short metallic ring, 0.4 seconds"
+  ],
+  "jackpot": [
+   "Arcade jackpot fanfare: fast rising chiptune arpeggio with sparkling synth hits and a final triumphant chord, 1.5 seconds"
+  ],
+  "superJackpot": [
+   "Huge arcade super jackpot: explosive synth hit, rising chiptune arpeggio, crowd cheer and final big chord, 3 seconds"
+  ],
+  "multiball": [
+   "Arcade multiball start: rising alarm siren with fast synth arpeggio and impact hit, 2.5 seconds"
+  ],
+  "modeStart": [
+   "Sci-fi power up: deep rising synth sweep ending in a bright stab, 1.5 seconds"
+  ],
+  "modeDone": [
+   "Victory jingle: short triumphant chiptune fanfare with sparkle, 1.5 seconds"
+  ],
+  "modeFail": [
+   "Failure jingle: short descending wah-wah synth, comedic, 1.2 seconds"
+  ],
+  "extraBall": [
+   "Arcade extra life sound: bright ascending bell arpeggio with shimmer, 1.2 seconds"
+  ],
+  "ballSave": [
+   "Quick rewind sound: tape rewind zip followed by a positive blip, 0.8 seconds"
+  ],
+  "drain": [
+   "Pinball ball drain: descending sad synth slide like a computer powering down, with a soft thud at the end, 1.2 seconds"
+  ],
+  "outlane": [
+   "Short descending synth slide with error buzz, comedic, 0.7 seconds"
+  ],
+  "bonus": [
+   "Fast arcade score counting: rapid rising blips like a counter running up, 2 seconds"
+  ],
+  "tilt": [
+   "Machine powering down: heavy electrical shutdown with descending pitch and a final clunk, 2 seconds"
+  ],
+  "nudge": [
+   "Heavy wooden cabinet being shoved: dull thump with rattling parts, 0.4 seconds"
+  ],
+  "plunge": [
+   "Pinball plunger launch: spring release twang and a steel ball shooting up a wooden lane, 0.8 seconds"
+  ],
+  "start": [
+   "Arcade game start: coin drop clink followed by a bright synth startup chord, 1.5 seconds"
+  ],
+  "gameOver": [
+   "Game over jingle: slow sad descending chiptune melody with a final low note, 3 seconds"
+  ],
+  "combo": [
+   "Quick ascending two-note synth zap with sparkle, 0.4 seconds"
+  ],
+  "target": [
+   "Bright positive arcade blip, two quick notes, 0.3 seconds"
+  ],
+  "kickback": [
+   "Powerful solenoid kick launching a steel ball with a rewind zip, 0.6 seconds"
+  ],
+  "mystery": [
+   "Slot machine reels spinning with rapid ticking and a final ding, 2 seconds"
+  ],
+  "highScore": [
+   "Triumphant arcade high score fanfare: long bright chiptune melody with fireworks, 4 seconds"
+  ],
+  "user": [
+   "A real user signs up, the rarest sound in the game: a warm doorbell ding-dong, then a small crowd of exactly one person cheering and a bright rising arcade fanfare, 1.8 seconds"
+  ],
+  "accept": [
+   "A big friendly software button being clicked: soft plastic click and a bright approving two-note chime, 0.4 seconds, dry"
+  ],
+  "hammock": [
+   "Pinball ball bouncing off a hammock: rubbery canvas boing with a short sleepy snore on top, comic, 0.6 seconds"
+  ],
+  "night": [
+   "Bedtime in an arcade: a music box plays four notes of a lullaby, a light switch clicks off, then quiet computer fans start whirring, 2 seconds"
+  ],
+  "morning": [
+   "Morning after: a rooster crows through a cheap synthesizer, followed by a cheerful notification ping, 1.5 seconds"
+  ],
+  "post": [
+   "Pinball up-post rising between the flippers: solid metallic thunk with a short pneumatic hiss and a reassuring low chime, 0.5 seconds"
+  ]
+ },
+ "music": {
+  "main": "Instrumental, loopable, 60 seconds. Upbeat synthwave meets Amiga tracker chiptune, 124 bpm, driving arpeggios, punchy drums, playful and confident, neon arcade pinball main theme. No vocals.",
+  "mode": "Instrumental, loopable, 60 seconds. Tense, urgent synthwave with Amiga tracker chiptune leads, 138 bpm, pulsing bass, ticking hi-hats, mission-in-progress feeling for a pinball game mode. No vocals.",
+  "multiball": "Instrumental, loopable, 60 seconds. Frantic high-energy chiptune drum and bass with synthwave pads, 160 bpm, euphoric and chaotic, arcade pinball multiball. No vocals.",
+  "friday": "Instrumental, loopable, 60 seconds. Epic over-the-top final boss music, orchestral hits with chiptune arpeggios and heavy synth bass, 150 bpm, triumphant and slightly unhinged. No vocals.",
+  "attract": "Instrumental, loopable, 60 seconds. Relaxed lo-fi synthwave with soft Amiga tracker melodies, 96 bpm, warm, late-night coding mood for an arcade attract screen. No vocals."
+ }
+}

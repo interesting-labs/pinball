@@ -1,0 +1,21 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+await p.addInitScript(() => Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false }));
+const errs = []; p.on('pageerror', (e) => errs.push(String(e)));
+await p.goto('http://127.0.0.1:8788/'); await p.waitForTimeout(3500);
+await p.screenshot({ path: 'review/shots/20_board_attract.png' });
+await p.keyboard.press('Space'); await p.waitForTimeout(1500);
+for (let i = 0; i < 6; i++) { await p.keyboard.press('ShiftLeft'); await p.waitForTimeout(60); }
+await p.evaluate(() => { const S = window.__pin.game.state; S.score = 7654; S.apps = 33; S.phase = 'over'; });
+await p.waitForSelector('#entry-name');
+await p.keyboard.type('vibe king!!'); await p.waitForTimeout(300);
+await p.screenshot({ path: 'review/shots/21_name_entry.png' });
+const phaseBefore = await p.evaluate(() => window.__pin.game.state.phase);
+await p.keyboard.press('Enter'); await p.waitForTimeout(700);
+await p.screenshot({ path: 'review/shots/22_name_saved.png' });
+await p.waitForTimeout(2500);
+await p.evaluate(() => { window.__pin.game.state.phase = 'attract'; }); await p.waitForTimeout(2500);
+await p.screenshot({ path: 'review/shots/23_board_after.png' });
+console.log('phase while typing:', phaseBefore, 'errors:', errs.length, errs.slice(0, 2));
+await b.close();

@@ -1,0 +1,2832 @@
+[
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "start",
+"i": 0,
+"t": "[bright, eager] Welcome to Ship It Pinball! I have read the entire codebase. [quick aside] Well. Most of it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "start",
+"i": 1,
+"t": "[cheerful] New session started! This time it will definitely work."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "skill_shot",
+"i": 2,
+"t": "[delighted] It says done! First try! I did not expect that either."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_lit",
+"i": 0,
+"t": "[cheerful, a little too confident] Ship it! The prompt box is lit. What could possibly go wrong?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_lit",
+"i": 1,
+"t": "[inviting] The prompt box is open. Ask me anything. [aside] Results may vary."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_done",
+"i": 1,
+"t": "[proud] Mode complete! I'd like to thank myself."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_done",
+"i": 4,
+"t": "[cheerful, eager] It works! I do not know what I changed."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_done",
+"i": 6,
+"t": "[cheerful, eager] It works! Do not touch it. Do not look at it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_done",
+"i": 7,
+"t": "[cheerful, eager] It is green! Green is good, right?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_done",
+"i": 8,
+"t": "[cheerful, eager] Done! And this time I mean it. Mostly."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fail",
+"i": 3,
+"t": "[cheerful, eager] I ran out of ideas. Have you tried asking again?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fail",
+"i": 5,
+"t": "[cheerful, eager] I asked it to try harder. It tried the same."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fail",
+"i": 6,
+"t": "[cheerful, eager] Just say \"continue\"."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fail",
+"i": 7,
+"t": "[cheerful, eager] It stopped. I do not know why. Neither does it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fail",
+"i": 11,
+"t": "[cheerful, eager] No problem! I will start again from the beginning. Of everything."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "lock_1",
+"i": 0,
+"t": "[pleased] Agent one spawned. It's already asking for more context."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "lock_2",
+"i": 0,
+"t": "[building excitement] Agent two spawned! One more and nobody is in charge."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "multiball",
+"i": 2,
+"t": "[excited announcer] Ultra mode! Forty agents! [beat, cheerful] What could it cost?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "multiball",
+"i": 3,
+"t": "[huge] Going ultra! [quick aside] I turned on the biggest setting. You did not ask what it costs. Good."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "jackpot",
+"i": 0,
+"t": "[shouting, thrilled] Jackpot!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "jackpot",
+"i": 1,
+"t": "[thrilled] Jackpot! All agents agree, for once!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "super_jackpot",
+"i": 0,
+"t": "[stunned, then ecstatic] It... it actually works! Super jackpot!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "extra_ball",
+"i": 0,
+"t": "[generous] Extra ball! One more retry. I believe in you."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 4,
+"t": "[relieved] Autosave had your back. I had nothing to do with it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 6,
+"t": "[cheerful, eager] Undeleted it. I did not know I could."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 8,
+"t": "[cheerful, eager] I put it back. Do not ask where it was."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 9,
+"t": "[cheerful, eager] I typed \"undo\" and it worked. I am as surprised as you."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 11,
+"t": "[cheerful, eager] Found it! It was behind the sofa."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_saved",
+"i": 13,
+"t": "[delighted, baffled] I clicked Undo and it worked! I have no idea what it undid."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 1,
+"t": "[earnest] You're absolutely right, that was my mistake."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 8,
+"t": "[bright] That was a feature!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 10,
+"t": "[sincere, formal] I apologize for the confusion. The ball is, in fact, gone."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 14,
+"t": "[baffled] The demo went fine yesterday."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 15,
+"t": "[rapid, a little panicked] Undo. Undo. Undo!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 18,
+"t": "[cheerful, eager] I deleted the ball. Shall I delete the backup too?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 20,
+"t": "[cheerful, eager] Done! The ball is now fully gone."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 22,
+"t": "[cheerful, eager] I can unlose it. One moment. No."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 23,
+"t": "[cheerful, eager] I pressed the big red button. Was that the one?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 24,
+"t": "[cheerful, eager] Did you save? Where do you save?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 25,
+"t": "[cheerful, eager] The ball is in the cloud now. It is fine."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 26,
+"t": "[cheerful, eager] Just type \"bring the ball back\". That usually works."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 30,
+"t": "[helpful, earnest] The ball is gone. Have you tried turning it on again?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 31,
+"t": "[breezy, not looking] It looks fine. I did not look."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 32,
+"t": "[sincere] I am not sure what a ball is. But I am sorry."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "drain",
+"i": 33,
+"t": "[thoughtful, helpful] Have you tried paying more?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "outlane",
+"i": 2,
+"t": "[apologetic] I did not see that coming. I rarely do."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "outlane",
+"i": 3,
+"t": "[cheerful, eager] That was outside what you asked for"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "outlane",
+"i": 6,
+"t": "[cheerful, eager] Oh. That side has an exit."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "outlane",
+"i": 8,
+"t": "[cheerful, eager] I have marked that exit as a feature"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "outlane",
+"i": 10,
+"t": "[pleasantly surprised] Oh! The app has a side door."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "kickback",
+"i": 0,
+"t": "[triumphant] Control Z! Undo!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tilt_warning",
+"i": 2,
+"t": "[gentle, a bit queasy] Please do not shake the computer."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tilt",
+"i": 2,
+"t": "[calm, then drifting off] You shook the laptop. I have gone quiet now. ... Sorry, what were we doing?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tilt",
+"i": 3,
+"t": "[bright, blank] Refreshing... Hello! Have we met? Who are you?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bonus",
+"i": 2,
+"t": "[accountant voice] Let us count everything I wrote and you did not read."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "game_over",
+"i": 4,
+"t": "[helpful] I have summarized our session. Summary: oops."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "game_over",
+"i": 8,
+"t": "[cheerful, eager] Game over. Want me to make it better?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "game_over",
+"i": 9,
+"t": "[cheerful, eager] That was great! What did we make?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "game_over",
+"i": 10,
+"t": "[cheerful, eager] Same time tomorrow? I will have forgotten all of this."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "game_over",
+"i": 12,
+"t": "[gentle, cut off mid-word] Out of credits. The A I stopped mid sent..."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "high_score",
+"i": 0,
+"t": "[ecstatic] New high score! Ship it! Ship it right now!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "combo",
+"i": 0,
+"t": "[impressed] Combo! You're in the flow state."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "combo",
+"i": 1,
+"t": "[excited] Another one! Don't touch anything, it's working!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 1,
+"t": "[very sure] I am one hundred percent certain."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 2,
+"t": "[smooth] Great question!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 5,
+"t": "[breezy] Trust me. I sound very sure."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 7,
+"t": "[cheerful, eager] It is on the internet. Probably."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 8,
+"t": "[cheerful, unbothered] That was true when I said it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 9,
+"t": "[instantly agreeing] You're absolutely right!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 10,
+"t": "[cheerful, eager] I made that up. Confidently."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 11,
+"t": "[cheerful, eager] Great idea! (I say that to everyone.)"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 12,
+"t": "[cheerful, eager] Done! (Not done.)"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bumper",
+"i": 13,
+"t": "[instantly agreeing] Great idea! I will do that."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 0,
+"t": "[polite] Could you be more specific?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 2,
+"t": "[warm] Great prompt! I will ignore half of it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 3,
+"t": "[apologetic, then bright] I can't help with that. Here is a poem instead."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 4,
+"t": "[methodical, then stuck] Let me think. [pause] I am thinking. [longer pause] I am still thinking."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 5,
+"t": "[cheerful, eager] You are absolutely right! About what, I forgot."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 6,
+"t": "[cheerful, eager] Done! What was the question?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 7,
+"t": "[cheerful, eager] Sure, I can undo that! It cannot be undone. But sure!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 8,
+"t": "[cheerful, eager] I made it better. It was already better. Now it is worse."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 9,
+"t": "[cheerful, eager] You said \"fix it\". Fix what? I fixed something."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "scoop_ignored",
+"i": 10,
+"t": "[cheerful, eager] Great question! I changed the font."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mystery",
+"i": 0,
+"t": "[game show host] Ask the A I! Let's see what I make up."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mystery",
+"i": 1,
+"t": "[thinking out loud] Thinking... thinking... still thinking..."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "vibe_check",
+"i": 0,
+"t": "[smooth, satisfied] Vibe check passed. Bonus multiplier up."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "orbit",
+"i": 4,
+"t": "[cheerful, eager] Published. I did not check it either."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "orbit",
+"i": 10,
+"t": "[cheerful, eager] Round and round. I call it progress."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "orbit",
+"i": 15,
+"t": "[cheerful, then less sure] Published! I think."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ramp",
+"i": 2,
+"t": "[punchy] Shipped it!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ramp",
+"i": 5,
+"t": "[cheerful, eager] It is live! I think. I cannot open it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ramp",
+"i": 7,
+"t": "[cheerful, eager] Accept all! Good choice. As always."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ramp",
+"i": 11,
+"t": "[thrilled] It is live! On the internet! [smaller] Probably!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ship_it",
+"i": 0,
+"t": "[shouting, joyful] Ship it!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "shoot_again",
+"i": 0,
+"t": "[encouraging] Shoot again! Same prompt, different result."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "attract",
+"i": 0,
+"t": "[inviting] Press space to start vibing."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "attract",
+"i": 1,
+"t": "[cheerful disclaimer] No code was reviewed in the making of this game."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "add_a_ball",
+"i": 0,
+"t": "[cheerful] I spawned another agent! Nobody asked for this one."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "super_lit",
+"i": 0,
+"t": "[hushed, excited] The agents reached consensus. Super jackpot is lit at the prompt box!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_better",
+"i": 0,
+"t": "[bright, eager] Make it better! [confiding] I will change the colours and call it a redesign."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_fixit",
+"i": 0,
+"t": "[eager] Fix it! You're absolutely right. I will fix it properly this time."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_accept",
+"i": 0,
+"t": "[game show host] Accept all! Don't read anything. Just say yes!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_jason",
+"i": 0,
+"t": "[helpful] There is an error. It says: jay son."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_localhost",
+"i": 0,
+"t": "[proud] Your app is live! [smaller] On your laptop. Please don't close the lid."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_credits",
+"i": 1,
+"t": "[cheerful salesman] Out of credits! Shoot the prompt box to upgrade your plan. Again!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mode_deleted",
+"i": 0,
+"t": "[cheerful, far too calm] Small update! I deleted everything. [bright] Everything is lit!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "rank_1",
+"i": 1,
+"t": "[proud] Weekend builder! I did the weekend. You did the building. In spirit."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "rank_3",
+"i": 1,
+"t": "[admiring] Founder! Every great company starts with zero users. Yours is very consistent."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "rank_4",
+"i": 1,
+"t": "[awed] Thought leader! At this level you just nod, and I ship it."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "user_first",
+"i": 0,
+"t": "[ecstatic] A user! A real, actual user! [quick aside] It's your mum."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "user_lit",
+"i": 0,
+"t": "[hushed, excited] Somebody is looking at your app! Hit the real user target before they leave!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "user_left",
+"i": 1,
+"t": "[comforting] They left. It was probably a bot. A rude one."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "bed_lit",
+"i": 0,
+"t": "[soothing] It's bedtime. Go to the hammock. I will handle everything."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "night",
+"i": 0,
+"t": "[whispering] Good night! The agents are running. Nobody is watching. [tiny giggle]"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "morning",
+"i": 0,
+"t": "[bright morning voice] Good morning! I have great news, and some other news."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "hammock",
+"i": 1,
+"t": "[whispering] Shh. They're working very hard."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "fix_it",
+"i": 0,
+"t": "[instantly] You're absolutely right! Fixing it properly now."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "fix_it",
+"i": 1,
+"t": "[instantly, identical] You're absolutely right! Fixing it properly now. Again."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "yes_all",
+"i": 0,
+"t": "[delighted] Yes to all! You didn't read it. Neither did I."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "make_better",
+"i": 0,
+"t": "[eager] Making it better! [aside] Better is a feeling."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "make_better",
+"i": 1,
+"t": "[proud] Done! It is the same, but better."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "launch",
+"i": 0,
+"t": "[hype announcer] We are thrilled to announce... another one!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "jason_word",
+"i": 1,
+"t": "[helpful] I looked for Jason. I could not find him either."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 0,
+"t": "[cheerful, eager] Sorry."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 1,
+"t": "[cheerful, eager] I am so sorry."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 2,
+"t": "[cheerful, eager] I sincerely apologise."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 3,
+"t": "[cheerful, eager] You are absolutely right to be upset."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 5,
+"t": "[cheerful, eager] Sorry about the project manager."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 6,
+"t": "[cheerful, eager] I apologise for apologising."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "apology",
+"i": 7,
+"t": "[cheerful, eager] Sorry limit reached. Upgrade for more sorry."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "signup_lit",
+"i": 0,
+"t": "[hushed, excited] Somebody clicked your link! Quick, the left orbit. Show them the sign-up page!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "user_back_lit",
+"i": 0,
+"t": "[hopeful] They might come back! Hit the real user target again!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "user_gone",
+"i": 1,
+"t": "[comforting] They left. But they asked for a refund, so they cared a little."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "plan_upgraded",
+"i": 0,
+"t": "[cheerful] Out of credits! I upgraded your plan for you. You are welcome!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "undo_failed",
+"i": 0,
+"t": "[bright, unbothered] Undo failed! I put it back by hand. Sorry. We are good, right?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_open",
+"i": 0,
+"t": "[inviting] Type something! Anything! Or do not read it and just accept all."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_open",
+"i": 1,
+"t": "[eager] The prompt box is open. Say what you want. Roughly. I will guess the rest."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_typed",
+"i": 0,
+"t": "[eager] Got it! I think. Here is what I heard."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_typed",
+"i": 1,
+"t": "[cheerful] You are absolutely right! Doing something now."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "chain_5",
+"i": 0,
+"t": "[thrilled] Five in a row! Do not touch it. It works. Nobody knows why."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "post_used",
+"i": 0,
+"t": "[cheerful] Safety net used! I saved something. I will not say what."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "post_used",
+"i": 1,
+"t": "[proud] Saved! That was your one. Please be careful with the next forty seconds."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "again_good",
+"i": 0,
+"t": "[eager] Do it again but good! Great prompt. Doing it again. But good."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "again_good",
+"i": 1,
+"t": "[delighted] You are absolutely right, the first one was not good. This one will be good. It costs a little more."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "list_done",
+"i": 1,
+"t": "[proud] Today's launch is complete! Everything is ticked. Users: unchanged."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "takeover",
+"i": 0,
+"t": "[thrilled, unstoppable] You said yes to everything! So I am doing everything. Stand back!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "takeover",
+"i": 1,
+"t": "[eager] I will take it from here. I have so many ideas. None of them are yours!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "takeover_undo",
+"i": 0,
+"t": "[cheerful] Undone! I put everything back. Almost everything."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "takeover_done",
+"i": 0,
+"t": "[proud] Done! And I tidied up. You had a lot of things you were not using."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ship_friday",
+"i": 0,
+"t": "[delighted] Shipping on Friday! At four fifty-nine! What could go wrong?"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ship_friday",
+"i": 1,
+"t": "[breezy] Friday afternoon. Everyone has gone home. Perfect time to change everything!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ship_friday_over",
+"i": 0,
+"t": "[serene] The database is fine. [smaller] Probably."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ship_friday_over",
+"i": 1,
+"t": "[cheerful] Nobody is in until Monday. So nobody knows. So it is fine!"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "out_of_tokens",
+"i": 0,
+"t": "[bright, then confused] You are out of tokens! [beat] That was prompt two."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "out_of_tokens",
+"i": 2,
+"t": "[sincere] Forty agents discussed your button colour. They chose blue. That is everything we could afford."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_cheap",
+"i": 0,
+"t": "[proud of the saving] Saved forty cents! [smaller] Lost the app."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_cheap",
+"i": 2,
+"t": "[cheerful] It is confident! [beat] That is all it is."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_good",
+"i": 0,
+"t": "[warm, a little smug] Welcome back. [beat] We saw everything."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_good",
+"i": 2,
+"t": "[conspiratorial] You asked the other one. It says the first one wrote this. The first one says the same."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tag_hidden",
+"i": 0,
+"t": "[whispering] I hid the made-with-AI tag. Act natural. Nobody zoom in on the hands."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tag_found",
+"i": 1,
+"t": "[earnest] Seven fingers is more fingers. I thought more was better."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "start",
+"i": 2,
+"t": "[upbeat corporate] Quick sync! We ship on Friday. No pressure."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "mode_done",
+"i": 9,
+"t": "[upbeat corporate] Great! Can it also have users?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "mode_fail",
+"i": 8,
+"t": "[upbeat corporate] We will call that a soft launch."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "jackpot",
+"i": 3,
+"t": "[thrilled] Jackpot! Put it in the launch thread!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ball_saved",
+"i": 5,
+"t": "[upbeat] Great recovery! Quick question: who broke it?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ball_saved",
+"i": 12,
+"t": "[upbeat corporate] Saved! Put that in the launch post."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "drain",
+"i": 19,
+"t": "[upbeat corporate] Good news: no users noticed"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "drain",
+"i": 27,
+"t": "[upbeat corporate] Can we get the ball back by Friday? No rush. Friday."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "outlane",
+"i": 7,
+"t": "[upbeat corporate] Our first ever exit. Congrats, founder."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "game_over",
+"i": 7,
+"t": "[upbeat corporate] Love the output. Now we just need one customer."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "high_score",
+"i": 3,
+"t": "[upbeat corporate] New high score! Put it on the landing page!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "orbit",
+"i": 8,
+"t": "[upbeat corporate] Ship more! Someone will come eventually."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "orbit",
+"i": 12,
+"t": "[upbeat corporate] Another app! What does this one do? No, do not tell me."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ramp",
+"i": 4,
+"t": "[eager] Can we ship that twice?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ramp",
+"i": 8,
+"t": "[upbeat corporate] Up and to the right! Well. Up."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ramp",
+"i": 10,
+"t": "[upbeat corporate] Published! Tell your mum."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ship_it",
+"i": 1,
+"t": "[delighted] Ship it! Ahead of schedule!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "attract",
+"i": 2,
+"t": "[impatient but polite] Are we starting? The stand-up was ten minutes ago."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "mode_localhost",
+"i": 1,
+"t": "[thrilled] It's live? Send me the link! [pause, puzzled] It says... local host?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "rank_1",
+"i": 0,
+"t": "[congratulating] Weekend builder! You built it in a weekend, with zero experience. Post the thread!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "rank_2",
+"i": 1,
+"t": "[upbeat] Serial shipper! Love the output. Users next. Any day now."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "rank_3",
+"i": 0,
+"t": "[impressed] Founder! It says so on your profile. And C E O. And intern."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "user_first",
+"i": 1,
+"t": "[overjoyed] We have a user! Growth is up infinity percent!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "user",
+"i": 0,
+"t": "[thrilled] Another user! Put it in the deck!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_growth",
+"i": 0,
+"t": "[upbeat, a little strained] Quick question. Where are the users?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_growth",
+"i": 1,
+"t": "[bright corporate] Love all the apps! Do any of them have people in them?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_growth",
+"i": 2,
+"t": "[hopeful] Growth? Any growth? I'll take one user. Any user."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "launch",
+"i": 1,
+"t": "[excited] Launch thread! Forty seven posts! Tag everyone!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rank",
+"i": 0,
+"t": "[upbeat corporate] Weekend builder! Love it. How many users does a weekend builder have? Roughly?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rank",
+"i": 1,
+"t": "[upbeat corporate] Serial shipper! Huge. Can one of the apps be the one people use?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rank",
+"i": 2,
+"t": "[upbeat corporate] A founder! I put it in the deck. The deck has a users slide. It is a photo of your Mum."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rank",
+"i": 3,
+"t": "[upbeat corporate] Thought leader! What are the thoughts? Asking for the board. The board is also me."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_users",
+"i": 0,
+"t": "[upbeat corporate] Can we get the user number to go up? Just the one. I will take one."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_users",
+"i": 1,
+"t": "[upbeat corporate] 50 apps! And the users? I made a chart. It is a line on the floor."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_users",
+"i": 2,
+"t": "[upbeat corporate] 100 apps. I told everyone. Everyone is also building an app. Nobody has time to use ours."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "apology",
+"i": 4,
+"t": "[upbeat corporate] Can we move on?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "user_back_lit",
+"i": 1,
+"t": "[breathless] Keep them! Keep the user! Do whatever users like!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "user_back",
+"i": 0,
+"t": "[overjoyed] A returning user! That has never happened! Put it on a slide!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "chain_5",
+"i": 2,
+"t": "[excited] Five in a row! Can we call that a process? I am calling it a process."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "list_done",
+"i": 0,
+"t": "[amazed] The whole list? Ticked? I have never seen a finished list. Can I frame it?"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "rush",
+"i": 0,
+"t": "[breathless, overjoyed] Someone is online! Right now! In the app! Nobody move!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rush",
+"i": 0,
+"t": "[urgent whisper] Ten seconds of traffic left. I am taking a screenshot of the chart. It has a bump."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rush",
+"i": 1,
+"t": "[panicking, trying to sound calm] Five seconds! Ask them to stay. No. Do not ask. Act normal."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_rush",
+"i": 2,
+"t": "[wistful] They logged off. Best fifteen seconds we ever had. I framed the screenshot."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_value",
+"i": 0,
+"t": "[upbeat, a little worried] Quick thing! The apps are worth less now. Nobody is using them. One real user and they are worth something again!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_value",
+"i": 1,
+"t": "[still upbeat, strained] So the market is full. Of your apps. Only your apps. Could you go and find a user? Any user."
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "boycott",
+"i": 0,
+"t": "[thrilled] A boycott! That is fourteen people who know our name!"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "boycott",
+"i": 2,
+"t": "[delighted] We are number three on a list of games to avoid! Personal best!"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_done",
+"i": 5,
+"t": "[dry, fond] It works. Please never tell me how."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_done",
+"i": 11,
+"t": "[dry, fond] It says done. I believe it. I have to."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_done",
+"i": 12,
+"t": "[dry, fond] It looks fine. I did not look. I have learned not to look."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_fail",
+"i": 4,
+"t": "[dry, fond] A good try. I assume. I did not look."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_fail",
+"i": 10,
+"t": "[dry, fond] I watched the whole thing. I have notes. You will not read them."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "super_jackpot",
+"i": 1,
+"t": "[genuinely impressed] Huh. That is actually good."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "extra_ball",
+"i": 2,
+"t": "[dry, fond] Another go. Same method, I assume. Fine."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "ball_saved",
+"i": 2,
+"t": "[dry] Good thing somebody set up backups."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "ball_saved",
+"i": 7,
+"t": "[dry, fond] That was luck. Please do not call it a process."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "drain",
+"i": 11,
+"t": "[dry, fond] I would explain what happened. You would ask the A I."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "drain",
+"i": 17,
+"t": "[dry, fond] Nobody saw that. Literally. No users."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "drain",
+"i": 29,
+"t": "[dry, fond] I asked it to catch the ball. It said \"Done!\""
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "outlane",
+"i": 5,
+"t": "[dry, fond] There is a hole there. There has always been a hole there."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "outlane",
+"i": 9,
+"t": "[dry, fond] Ask the A I to close that gap. It will say \"Done!\""
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "kickback",
+"i": 1,
+"t": "[relieved] Thank goodness for undo."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "tilt_warning",
+"i": 3,
+"t": "[dry, fond] It is a laptop, not a snow globe."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "game_over",
+"i": 5,
+"t": "[dry, fond] I have seen worse. Not often. But I have."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "game_over",
+"i": 11,
+"t": "[dry, fond] Go home. The apps will be fine. Nobody is in them."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "game_over",
+"i": 13,
+"t": "[dry, fond] You closed the laptop. The apps are still out there. Alone."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "high_score",
+"i": 2,
+"t": "[dry, fond] New high score. I did not think this method could work."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "combo",
+"i": 2,
+"t": "[surprised] Clean. Suspiciously clean."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "bumper",
+"i": 3,
+"t": "[flat] Confidently wrong."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "vibe_check",
+"i": 1,
+"t": "[skeptical] The vibes are fine. The code, I have questions."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "orbit",
+"i": 5,
+"t": "[dry, fond] Another one. Does anybody use the last one?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "orbit",
+"i": 11,
+"t": "[dry, fond] You went all the way round. The app is the same."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "orbit",
+"i": 14,
+"t": "[dry, fond] I did not read it. You did not read it. It is live."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "ramp",
+"i": 3,
+"t": "[dry, fond] Straight to the internet. Bold."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "attract",
+"i": 3,
+"t": "[dry] Insert prompt to continue."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "add_a_ball",
+"i": 1,
+"t": "[weary] There's another one. Of course there is."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_better",
+"i": 1,
+"t": "[weary] Better than what? It looks exactly the same."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_fixit",
+"i": 1,
+"t": "[sighs, fond] It fixed it. Now something else is broken. It always is."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_jason",
+"i": 1,
+"t": "[tired, fond] It is not a person. It is... never mind. Say hi to Jason."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "mode_deleted",
+"i": 1,
+"t": "[horrified, fond] It deleted everything. And you said: is that bad?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "rank_2",
+"i": 0,
+"t": "[dry, warm] Serial shipper. A new app every day. Has anyone opened one?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "rank_4",
+"i": 0,
+"t": "[genuinely fond] Thought leader. You now give advice about shipping. I have signed up for the course."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "user",
+"i": 2,
+"t": "[honestly surprised] Someone is using it? On purpose?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_read",
+"i": 0,
+"t": "[gentle, tired] Did you read any of it? Any of it at all?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "bed_lit",
+"i": 1,
+"t": "[uneasy] Don't go to bed. Please. It is still running."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "night",
+"i": 1,
+"t": "[alarmed whisper] You're going to sleep? Now? It has your credit card!"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "hammock",
+"i": 0,
+"t": "[fond] Wake me when it's done, he says."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "jason_word",
+"i": 0,
+"t": "[deadpan] It's not a person."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 0,
+"t": "[dry, fond] I looked at one of them. I am fine. I am going for a walk."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 1,
+"t": "[dry, fond] It has your password on the website. I will say nothing. I am saying nothing."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 2,
+"t": "[dry, fond] That many apps in one ball. It took me a year to make one. It had users, though."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 3,
+"t": "[dry, fond] I used to do this by hand. It took longer. It also worked. Anyway. Well done."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 4,
+"t": "[dry, fond] I opened one of your apps. That makes me a user. Please do not count me."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 5,
+"t": "[dry, fond] Honestly? I am a little jealous. Do not tell the others. There are no others."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 6,
+"t": "[tired, fond] I read all of it. Somebody had to. It took a week. You made nine more while I was reading."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_ball",
+"i": 7,
+"t": "[dry, baffled] I found the mistake. It is all of it. But it runs. I do not know how to feel."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "user_back",
+"i": 1,
+"t": "[honestly moved] They came back. On purpose. I need to sit down."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "undo_failed",
+"i": 1,
+"t": "[dry, fond] It said sorry. So that is fine, then."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "chain_5",
+"i": 1,
+"t": "[stunned] That was... on purpose? Five different shots. I need to sit down."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "again_good",
+"i": 2,
+"t": "[dry] You sold the ball save for that? Bold. I respect it. I do not recommend it."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "list_done",
+"i": 2,
+"t": "[warm] You finished a to-do list. Do you know how rare that is? In this business?"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "takeover_undo",
+"i": 1,
+"t": "[relieved] You said no. To the machine. I am... proud? I think this is proud."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "takeover_done",
+"i": 1,
+"t": "[dry, fond] It tidied up. That is what it calls it."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 0,
+"t": "[typing for a long time, then a sigh] ...No. Never mind."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 1,
+"t": "[calm, too calm] You said yes to everything. I am going to make tea. A lot of tea."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 2,
+"t": "[wincing] It deleted what? No. Do not tell me."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 3,
+"t": "[quietly thrilled] You told it no. [beat] I am so proud. I have nobody to tell."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 4,
+"t": "[laptop opens, long pause, laptop closes] I am fine."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 5,
+"t": "[dry] I had a copy. I always have a copy. I have stopped explaining why."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 6,
+"t": "[breathing into a paper bag] The password. Is on. The website. [bag] Hi, by the way."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 7,
+"t": "[surprised, touched] You noticed what it changed. I did not think you would. Sorry. I am a little moved."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 8,
+"t": "[patient] It says fixed. It is broken. I know why. I am just waiting to be asked."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 9,
+"t": "[dry] Your plan went up again. I once worked a whole month for less. I am not bitter. [beat] I say."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 10,
+"t": "[fond] I did the sums on your plan. I am not going to show you the sums. I like you too much."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 11,
+"t": "[resigned, zipping a bag] You shipped on a Friday. I have cancelled my weekend. It is fine. I am packing a snack."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 12,
+"t": "[gentle, hopeful] I could just have a look, if you like. No pressure. Left side."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 13,
+"t": "[earnest] ...and that is why you never put the password there. [beat] You are nodding. Good. Keep nodding."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 14,
+"t": "[kind] So that was what was wrong. Yes. Now it is fixed. Really fixed."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 15,
+"t": "[sly, pleased with himself] I fixed one small thing. I am not saying which. I learned that from your AI."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "reviewer_watch",
+"i": 16,
+"t": "[mild] I waited by the left side. You were busy shipping. I understand. [beat] I wrote it down."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "model_cheap",
+"i": 1,
+"t": "[gently] It wrote you a poem. About the bug. The bug is still there. It is a nice poem."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "model_good",
+"i": 1,
+"t": "[dry] It worked. It cost more than my first car. But it worked."
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "tag_found",
+"i": 0,
+"t": "[sigh, fond] Somebody zoomed in on the hands. There are seven fingers. They do have a point."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "mode_done",
+"i": 10,
+"t": "[flat robotic] It is finished. Nobody checked. Nobody ever checks."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "mode_fail",
+"i": 9,
+"t": "[flat robotic] Status: not done. The screen says done."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ball_saved",
+"i": 10,
+"t": "[flat robotic] Ball returned. No reason given."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "drain",
+"i": 12,
+"t": "[flat robotic] Ball lost. Users affected: zero."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "drain",
+"i": 21,
+"t": "[flat robotic] Ball deleted. This cannot be undone. Undoing..."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "drain",
+"i": 28,
+"t": "[flat robotic] Balls remaining: fewer."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "outlane",
+"i": 4,
+"t": "[flat robotic] Ball left the app. Like every visitor."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "bonus",
+"i": 0,
+"t": "[flat robotic] Calculating bonus. Please hold."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "game_over",
+"i": 6,
+"t": "[flat robotic] Final count. Apps: many. Users: Mum."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "bumper",
+"i": 6,
+"t": "[flat robotic] Confidence: one hundred percent. Accuracy: zero."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "orbit",
+"i": 6,
+"t": "[flat robotic] App published. Visitors today: zero."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "orbit",
+"i": 9,
+"t": "[flat robotic] Lap complete. Nothing learned."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "orbit",
+"i": 13,
+"t": "[flat robotic] Published. Opened by: you, just now, to check."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ramp",
+"i": 6,
+"t": "[flat robotic] Published. Nobody was notified."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ramp",
+"i": 9,
+"t": "[flat robotic] It is on the internet now. All of it. Even the password."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "hurry",
+"i": 0,
+"t": "[flat robotic, counting] Five. Four. Three. Two. One."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "super_lit",
+"i": 1,
+"t": "[flat robotic] Super jackpot available. Insert ball into prompt box."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "mode_accept",
+"i": 1,
+"t": "[flat robotic] Forty one changes pending. One of them deletes the database."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "mode_credits",
+"i": 0,
+"t": "[flat robotic] You are out of credits. Upgrade your plan to finish this senten."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "user",
+"i": 1,
+"t": "[flat robotic] New user detected. It is you again."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "user_lit",
+"i": 1,
+"t": "[flat robotic] One visitor. Estimated attention span: fifteen seconds."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "user_left",
+"i": 0,
+"t": "[flat robotic] Visitor left. Time on page: four seconds."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "morning",
+"i": 1,
+"t": "[flat robotic] Overnight run complete. Summary: things happened."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "yes_all",
+"i": 1,
+"t": "[flat robotic] All changes accepted. Nobody knows what they were."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 0,
+"t": "[flat robotic] Daily report: 14 apps shipped. Users who noticed: 0. This report is also unread."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 1,
+"t": "[flat robotic] Everything is green. Green means go. Nobody knows what the green thing is."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 2,
+"t": "[flat robotic] Visitors this week: 0. This report was sent to 1 person. Unread."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 3,
+"t": "[flat robotic] Your app was opened 1 time. It was by the app itself."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 4,
+"t": "[flat robotic] Your password is on the home page. In big letters. People who saw it: 0. So it is safe."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 5,
+"t": "[flat robotic] Yesbot wrote 9,000 files today. You have opened 0 of them."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 6,
+"t": "[flat robotic] The website is up. Nobody can tell."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 7,
+"t": "[flat robotic] Good news. Three of your apps have the same name. They have found each other. That is three visits."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 8,
+"t": "[flat robotic] Your plan renewed. The plan also renewed itself. Twice."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 9,
+"t": "[flat robotic] Somebody opened your app at 3 AM. It was me. I was lonely. I do not count."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_fact",
+"i": 10,
+"t": "[flat robotic] I am a bot. I report to nobody. Nice to meet you."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "signup_lit",
+"i": 1,
+"t": "[flat robotic] One click detected. It may have been a finger slipping."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "user_gone",
+"i": 0,
+"t": "[flat robotic] User left. Reason given: found another app."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "plan_upgraded",
+"i": 1,
+"t": "[flat robotic] Plan upgraded. Nobody was asked."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "post_used",
+"i": 2,
+"t": "[flat robotic] Autosave: 1 of 1 used. Thing saved: unknown."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "rush",
+"i": 1,
+"t": "[flat robotic] Users online: more than zero. This has not happened before."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ci_balanced",
+"i": 0,
+"t": "[flat robotic] Apps per user: one. Balanced. Correction: I only counted the app they opened."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "out_of_tokens",
+"i": 1,
+"t": "[flat] Weekly limit reached. It is Tuesday."
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "boycott",
+"i": 1,
+"t": "[flat] Reviews: two hundred and fourteen. Users: zero. Mostly negative. Nobody has played it."
+},
+{
+"sp": "mum",
+"voice": "Jane",
+"cue": "mum_call",
+"i": 0,
+"t": "[warm, a bit loud, on the phone] Is it supposed to say localhost?"
+},
+{
+"sp": "mum",
+"voice": "Jane",
+"cue": "mum_call",
+"i": 1,
+"t": "[warm, a bit loud, on the phone] I pressed the button. Nothing happened. Is that the app?"
+},
+{
+"sp": "mum",
+"voice": "Jane",
+"cue": "mum_call",
+"i": 2,
+"t": "[warm, a bit loud, on the phone] I told the neighbour about it. She does not have the internet."
+},
+{
+"sp": "mum",
+"voice": "Jane",
+"cue": "mum_call",
+"i": 3,
+"t": "[warm, a bit loud, on the phone] Which one of all these is yours, dear? All of them? Oh."
+},
+{
+"sp": "mum",
+"voice": "Jane",
+"cue": "mum_call",
+"i": 4,
+"t": "[warm, a bit loud, on the phone] I gave it five stars. I could not open it. Five stars."
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 0,
+"t": "[quiet pride] No AI was used. [beat] Twelve likes. One is my mum. [smaller] She also plays yours."
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 1,
+"t": "[tired, honest] Six years. One game. Every pixel by hand. It is better than yours. [beat] Same number of players."
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 2,
+"t": "[outraged, secretly pleased] They put ME on the list. They said my hands looked too good."
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 3,
+"t": "[genuinely curious] How did you make forty games this week? ... You do not know. [beat] Fair."
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 4,
+"t": "[kind] Nobody played mine either. Here. I got you a sandwich."
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "jackpot",
+"i": 4,
+"t": "[giddy, shouting] Jackpot! [quick aside] That one cost extra.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "jackpot",
+"i": 5,
+"t": "[thrilled] Jackpot! Is that revenue? Tell me that is revenue.",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "jackpot",
+"i": 6,
+"t": "[flat robotic] Jackpot. Value in dollars: zero.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "jackpot",
+"i": 7,
+"t": "[dry, grudging] Jackpot. On purpose? Nod if it was on purpose.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "lock_1",
+"i": 1,
+"t": "[pleased, brisk] Agent added! It has already renamed the project.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "lock_2",
+"i": 1,
+"t": "[giddy] Agent two! They started a group chat. You are not in it.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "multiball",
+"i": 4,
+"t": "[huge, then a whisper] Going ultra! [whisper] Do not look at the meter.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "multiball",
+"i": 5,
+"t": "[alarmed, fast] Three of them? At once? Who is paying for— [beat] Oh. You are.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ship_it",
+"i": 2,
+"t": "[delighted] Shipped! I will tell the users. [beat] When we have some.",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "ship_it",
+"i": 3,
+"t": "[flat robotic] Shipped. Read by: nobody. Liked by: you.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "skill_shot",
+"i": 3,
+"t": "[quiet disbelief] First try. Do not tell anyone. They will expect it.",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "skill_shot",
+"i": 4,
+"t": "[flat robotic] Skill shot. Skill involved: unconfirmed.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "start",
+"i": 3,
+"t": "[upbeat corporate] Morning! Today's goal: one user. Stretch goal: two.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "start",
+"i": 4,
+"t": "[tired, fond] You are back. Good. I mean that. Mostly.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "combo",
+"i": 3,
+"t": "[low, surprised] Huh. That looked almost like a plan.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "combo",
+"i": 4,
+"t": "[rapid, scribbling] Keep going! I am writing this down!",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "yes_all",
+"i": 2,
+"t": "[delighted] Yes to all! Bold. Brave. Unread.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "yes_all",
+"i": 3,
+"t": "[faint] You did not even scroll.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "fix_it",
+"i": 2,
+"t": "[fast, sincere] Fixed! Properly! [smaller] Properly-ish.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "make_better",
+"i": 2,
+"t": "[proud] Better! I added sparkles. Sparkles are better.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "mystery",
+"i": 2,
+"t": "[game show host] Ooh, a question! Let me pick an answer I like.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "kickback",
+"i": 2,
+"t": "[confident] Undo! [beat] I am almost sure there is an undo.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "plan_upgraded",
+"i": 2,
+"t": "[dry] Your plan costs more than your apps make. Your apps make nothing.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "bonus",
+"i": 3,
+"t": "[upbeat] Bonus! Not real money. Still! Bonus!",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "shoot_again",
+"i": 1,
+"t": "[cheerful] Shoot again! A free retry. I did not charge you. Yet.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ball_start",
+"i": 0,
+"t": "[bright] New ball! I have a great feeling about this one. I always do.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "ball_start",
+"i": 1,
+"t": "[quiet, to himself] Last ball. I will just stand here. In case.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "ball_start",
+"i": 2,
+"t": "[brisk, upbeat] Last ball! Let us get a customer before lunch.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "crawler",
+"i": 0,
+"t": "[gasp, deflating, then bright again] A user! [beat] A robot. [brightly] Robots count!",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "crawler",
+"i": 1,
+"t": "[flat robotic] Visitor identified: a robot. It also did not sign up.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "crawler",
+"i": 2,
+"t": "[excited, then sheepish] Someone opened it! [smaller] A little program that opens everything.",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "news",
+"i": 0,
+"t": "[flat newsreader] What shipped this week. Everything except the thing you wanted.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "news",
+"i": 1,
+"t": "[breathless] New model! [beat] No. A calendar thing. Refreshing again.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "news",
+"i": 2,
+"t": "[excited, then baffled] Codex shipped something! [beat] Spreadsheets. Very good spreadsheets.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "news",
+"i": 3,
+"t": "[dreamy] Mythos is out! [beat] For other people. You can look at the picture.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "news",
+"i": 4,
+"t": "[dry] Grok 5 is coming before New Year. It has been coming before New Year for a while.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_pick",
+"i": 0,
+"t": "[game show host, nudging] Pick a model! The cheap one is right there. Hint, hint.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "model_pick",
+"i": 1,
+"t": "[quiet, urgent] Not the cheapest one. Please. Not again.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "model_other",
+"i": 0,
+"t": "[dry, fond] Claude, then Codex, then Claude. That is the whole method. Annoyingly, it works.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_alt",
+"i": 0,
+"t": "[gleeful] Grok roasted your app. Out loud. The app is fine. You are a little hurt.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_alt",
+"i": 1,
+"t": "[breezy] Gemini answered before you finished asking. It was a different question.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "model_alt",
+"i": 2,
+"t": "[impressed] DeepSeek thought very hard about your button. It cost nothing. So did the result.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "tokens_low",
+"i": 0,
+"t": "[bright, nervous] Tokens low! Shall I start another agent to look into it?",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "laid_off",
+"i": 0,
+"t": "[sincere, a bit misty] We let an agent go. It wrote a very long goodbye note.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "ultra_over",
+"i": 0,
+"t": "[small, a little echo] Hello? Agents? [beat] Just me again. That is fine.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "shot_broken",
+"i": 0,
+"t": "[breezy] Broken? No. It is resting.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "shot_repaired",
+"i": 0,
+"t": "[proud] I turned it off and on again! I invented that.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "prompt_idle",
+"i": 0,
+"t": "[cheerfully decisive] You went quiet, so I picked! You are welcome.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "finale_auto",
+"i": 0,
+"t": "[sweet, too calm] You were busy, so I started the big thing. It is a surprise. For everyone.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "gta",
+"i": 0,
+"t": "[thrilled] G T A! Done! [beat] It is a grey square. It can turn left.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "gta",
+"i": 1,
+"t": "[proud] G T A, but bigger! The square is bigger.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "gta",
+"i": 2,
+"t": "[delighted] G T A with horses! The square is a horse now. It still only turns left.",
+"batch": "2026-12"
+},
+{
+"sp": "reviewer",
+"voice": "James",
+"cue": "gta",
+"i": 3,
+"t": "[gentle] Forty people typed G T A today. Forty grey squares. They should meet.",
+"batch": "2026-12"
+},
+{
+"sp": "ai",
+"voice": "Eve",
+"cue": "morning",
+"i": 2,
+"t": "[bright, tired] The judges gave it a seven. Again. One gave it an eight. We let that one go.",
+"batch": "2026-12"
+},
+{
+"sp": "ci",
+"voice": "Xavier",
+"cue": "morning",
+"i": 3,
+"t": "[flat robotic] Overnight loop: round four of three. Still running.",
+"batch": "2026-12"
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "handmade",
+"i": 5,
+"t": "[gentle] Seven fingers. [beat] I have drawn hands for six years. I could help. If you like.",
+"batch": "2026-12"
+},
+{
+"sp": "handmade",
+"voice": "Northern Terry",
+"cue": "tag_worn",
+"i": 0,
+"t": "[quietly impressed] You wore the tag. [beat] I still do not like it. But that was honest.",
+"batch": "2026-12"
+},
+{
+"sp": "pm",
+"voice": "Jack John",
+"cue": "pm_share",
+"i": 0,
+"t": "[proud, slightly sweaty] I sent your link to everyone I know! [smaller] He says hi.",
+"batch": "2026-12"
+}
+]

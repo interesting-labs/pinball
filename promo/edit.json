@@ -1,0 +1,326 @@
+{
+ "music": {
+  "file": "main",
+  "from": 8,
+  "vol": 0.5
+ },
+ "duck": 0.42,
+ "voice_vol": 1.0,
+ "sfx_skip": [
+  "music",
+  "flip",
+  "spin",
+  "type"
+ ],
+ "sfx_vol": {
+  "*": 0.32,
+  "bumper": 0.22,
+  "sling": 0.2,
+  "target": 0.22,
+  "lane": 0.2,
+  "multiball": 0.4,
+  "jackpot": 0.4,
+  "user": 0.4
+ },
+ "shots": [
+  {
+   "note": "1 hook",
+   "take": "intro",
+   "from": 20,
+   "frames": 186,
+   "vo": [
+    {
+     "file": "attract_1",
+     "at": 0.25
+    }
+   ],
+   "titles": [
+    {
+     "id": "1a",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "note": "2 start",
+   "take": "intro",
+   "from": 206,
+   "frames": 264,
+   "vo": [
+    {
+     "file": "start_1",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "2a",
+     "at": 0.2,
+     "until": 1.93
+    },
+    {
+     "id": "2b",
+     "at": 1.93
+    }
+   ]
+  },
+  {
+   "note": "3 yes",
+   "take": "main",
+   "from": 550,
+   "frames": 250,
+   "vo": [
+    {
+     "file": "yes_all_0",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "3a",
+     "at": 0.2,
+     "until": 3.1700000000000004
+    },
+    {
+     "id": "3b",
+     "at": 3.1700000000000004
+    }
+   ]
+  },
+  {
+   "note": "4 ultra",
+   "take": "main",
+   "from": 4360,
+   "frames": 420,
+   "vo": [
+    {
+     "file": "multiball_2",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "4a",
+     "at": 0.2,
+     "until": 2.83
+    },
+    {
+     "id": "4b",
+     "at": 2.83
+    }
+   ]
+  },
+  {
+   "note": "5 tokens",
+   "take": "main",
+   "from": 5750,
+   "frames": 460,
+   "vo": [
+    {
+     "file": "out_of_tokens_0",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "5a",
+     "at": 0.2,
+     "until": 2.3400000000000003
+    },
+    {
+     "id": "5b",
+     "at": 2.3400000000000003
+    }
+   ]
+  },
+  {
+   "note": "6 user",
+   "take": "main",
+   "from": 5010,
+   "frames": 350,
+   "vo": [
+    {
+     "file": "user_first_0",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "6a",
+     "at": 0.2,
+     "until": 3.98
+    },
+    {
+     "id": "6b",
+     "at": 3.98
+    }
+   ]
+  },
+  {
+   "note": "7 boycott",
+   "take": "main",
+   "from": 6600,
+   "frames": 240,
+   "vo": [
+    {
+     "file": "boycott_0",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "7a",
+     "at": 0.2,
+     "until": 1.49
+    },
+    {
+     "id": "7b",
+     "at": 1.49
+    }
+   ]
+  },
+  {
+   "note": "8 read",
+   "take": "main",
+   "from": 10985,
+   "frames": 270,
+   "vo": [
+    {
+     "file": "reviewer_read_0",
+     "at": 0.2
+    }
+   ],
+   "titles": [
+    {
+     "id": "8a",
+     "at": 0.2,
+     "until": 2.09
+    },
+    {
+     "id": "8b",
+     "at": 2.09
+    }
+   ]
+  },
+  {
+   "note": "9 end",
+   "take": "main",
+   "from": 13470,
+   "frames": 390,
+   "vo": [
+    {
+     "file": "game_over_8",
+     "at": 0.5
+    }
+   ],
+   "titles": [
+    {
+     "id": "end",
+     "at": 0.15
+    }
+   ]
+  }
+ ],
+ "titles": [
+  {
+   "id": "1a",
+   "who": "ai",
+   "text": "No code was *reviewed* in the making of this game.",
+   "size": 84
+  },
+  {
+   "id": "2a",
+   "who": "ai",
+   "text": "New session started!",
+   "size": 84
+  },
+  {
+   "id": "2b",
+   "who": "ai",
+   "text": "New session started! *This time it will definitely work.*",
+   "size": 84
+  },
+  {
+   "id": "3a",
+   "who": "ai",
+   "text": "Yes to all! You didn't read it.",
+   "size": 84
+  },
+  {
+   "id": "3b",
+   "who": "ai",
+   "text": "Yes to all! You didn't read it. *Neither did I.*",
+   "size": 84
+  },
+  {
+   "id": "4a",
+   "who": "ai",
+   "text": "Ultra mode! Forty agents!",
+   "size": 84
+  },
+  {
+   "id": "4b",
+   "who": "ai",
+   "text": "Ultra mode! Forty agents! *What could it cost?*",
+   "size": 84
+  },
+  {
+   "id": "5a",
+   "who": "ai",
+   "text": "You are out of tokens!",
+   "size": 84
+  },
+  {
+   "id": "5b",
+   "who": "ai",
+   "text": "You are out of tokens! *That was prompt two.*",
+   "size": 84
+  },
+  {
+   "id": "6a",
+   "who": "ai",
+   "text": "A user! A real, actual user!",
+   "size": 84
+  },
+  {
+   "id": "6b",
+   "who": "ai",
+   "text": "A user! A real, actual user! *It's your mum. Again.*",
+   "size": 84
+  },
+  {
+   "id": "7a",
+   "who": "pm",
+   "text": "A boycott!",
+   "size": 78
+  },
+  {
+   "id": "7b",
+   "who": "pm",
+   "text": "A boycott! *That is fourteen people who know our name!*",
+   "size": 78
+  },
+  {
+   "id": "8a",
+   "who": "reviewer",
+   "text": "Did you read any of it?",
+   "size": 84
+  },
+  {
+   "id": "8b",
+   "who": "reviewer",
+   "text": "Did you read any of it? *Any of it at all?*",
+   "size": 84
+  },
+  {
+   "id": "end",
+   "end": true,
+   "lines": [
+    "Free. In your browser.",
+    "*No signup. No tokens.*"
+   ],
+   "url": "shipit-pinball.pages.dev",
+   "small": "VIBE CODED. OBVIOUSLY."
+  }
+ ]
+}
