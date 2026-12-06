@@ -165,6 +165,12 @@
       #help em { color: #fff; font-style: normal; }
       #help .tab { display: none; }
       /* a ball is in play: the card folds down to a tab */
+      /* the link to the code: between games and while paused, never in the way of a ball */
+      #source { position: absolute; left: 16px; bottom: 14px; z-index: 4; pointer-events: auto; color: var(--dim); text-decoration: none;
+        font-size: 11px; letter-spacing: 0.08em; padding: 4px 8px; border: 1px solid rgba(120, 110, 180, 0.25); border-radius: 6px;
+        background: rgba(8, 7, 16, 0.6); transition: opacity 0.3s, color 0.2s; }
+      #source:hover { color: #fff; border-color: rgba(200, 190, 255, 0.5); }
+      body:not(.hero):not(.paused) #source { opacity: 0; pointer-events: none; }
       #help.min { width: auto; padding: 5px 11px; opacity: 0.7; top: auto; bottom: 18px; right: 52px; }
       #help.min .card { display: none; }
       #help.min .tab { display: block; }
@@ -314,6 +320,7 @@
       </div>
       <div id="toast"></div>
       <div id="power"><i></i></div>
+      <a id="source" href="https://github.com/interesting-labs/pinball" target="_blank" rel="noopener">OPEN SOURCE ON GITHUB &rarr;</a>
     </div>
     <script type="module" src="/src/main.js"></script>
   </body>

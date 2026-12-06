@@ -12,6 +12,7 @@
       #dmd canvas { width: 100%; height: auto; border-radius: 4px; }
       #help { position: fixed; left: 12px; bottom: 12px; color: #7c86a0; pointer-events: none;
         font: 12px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      #help a { color: #c9d2e6; pointer-events: auto; }
       @media (max-aspect-ratio: 3/4) {
         #dmd { left: 50%; transform: translateX(-50%); width: min(92vw, 420px); }
         #help { display: none; }
@@ -23,7 +24,8 @@
     <div id="help">
       FLIPPERS: SHIFT / ARROWS / Z M<br />
       START, LAUNCH: SPACE (HOLD, LET GO)<br />
-      NUDGE: UP ARROW &nbsp; SOUND: S
+      NUDGE: UP ARROW &nbsp; SOUND: S<br />
+      <a href="https://github.com/interesting-labs/pinball" target="_blank" rel="noopener">BUILD YOUR OWN: SOURCE ON GITHUB &rarr;</a>
     </div>
     <script type="module" src="/src/starter/main.js"></script>
   </body>
